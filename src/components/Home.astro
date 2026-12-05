@@ -2,11 +2,14 @@
 import Base from '../layouts/Base.astro';
 import Header from './Header.astro';
 import Footer from './Footer.astro';
-import { ui, paths, languages, servicePath, type Lang } from '../i18n/ui';
+import { ui, languages, servicePath, type Lang } from '../i18n/ui';
 import { services } from '../i18n/services';
+import { profile, publications } from '../i18n/profile';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = ui[lang];
+const p = profile[lang];
+const pad = (n: number) => String(n).padStart(2, '0');
 ---
 <Base lang={lang}>
   <Header lang={lang} />
@@ -15,67 +18,58 @@ const t = ui[lang];
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-text">
-          <p class="role">{t.role}</p>
+          <p class="eyebrow">{t.role}</p>
           <h1>{t.heroTitle}</h1>
-          <p class="lead">{t.heroLead}</p>
+          <p class="hero-lead">{t.heroLead}</p>
           <div class="actions">
             <a class="btn btn-primary" href="#contact">{t.heroCta}</a>
-            <a class="btn btn-ghost" href="#areas">{t.heroSecondary}</a>
+            <a class="btn btn-line" href="#areas">{t.heroSecondary}</a>
           </div>
+          <p class="langline"><span aria-hidden="true"></span>{p.langLine}</p>
         </div>
-        <figure class="portrait">
-          <div class="arch">
-            <picture>
-              <source type="image/webp" srcset="/images/aziza-portrait-480.webp 480w, /images/aziza-portrait-800.webp 800w" sizes="(max-width: 600px) 300px, 420px" />
-              <img src="/images/aziza-portrait-800.jpg" srcset="/images/aziza-portrait-480.jpg 480w, /images/aziza-portrait-800.jpg 800w" sizes="(max-width: 600px) 300px, 420px" width="800" height="1014" alt="Aziza Rajabova" fetchpriority="high" decoding="async" />
-            </picture>
-          </div>
-          <span class="bubble b1" lang="en">{t.greetings[0]}</span>
-          <span class="bubble b2" lang="ru">{t.greetings[1]}</span>
-          <span class="bubble b3" lang="uz-Latn">{t.greetings[2]}</span>
+        <figure class="plate">
+          <div class="frame"><picture>
+            <source type="image/webp" srcset="/images/aziza-hero-480.webp 480w, /images/aziza-hero-800.webp 800w" sizes="(max-width: 860px) 80vw, 440px" />
+            <img src="/images/aziza-hero-800.jpg" srcset="/images/aziza-hero-480.jpg 480w, /images/aziza-hero-800.jpg 800w" sizes="(max-width: 860px) 80vw, 440px" width="800" height="1000" alt="Aziza Rajabova" fetchpriority="high" decoding="async" />
+          </picture></div>
+          <figcaption><strong>Aziza Rajabova</strong><span>{t.role}</span></figcaption>
         </figure>
       </div>
-    </section>
-
-    <section class="band langband">
-      <div class="wrap">
-        <h2>{t.langTitle}</h2>
-        <p class="lead">{t.langLead}</p>
-        <ul class="lang-cards">
-          {t.langCards.map((c, i) => (
-            <li lang={['en', 'ru', 'uz-Latn'][i]}>
-              <h3>{c.title}</h3>
-              <p>{c.body}</p>
-            </li>
-          ))}
+      <div class="creds">
+        <ul class="wrap">
+          {p.creds.map((c) => (<li><strong>{c.value}</strong><span>{c.label}</span></li>))}
         </ul>
       </div>
     </section>
 
     <section class="band" id="areas">
-      <div class="wrap">
-        <h2>{t.areasTitle}</h2>
-        <p class="lead">{t.areasLead}</p>
-        <ul class="areas">
+      <div class="wrap split">
+        <header class="sec-head">
+          <h2>{t.areasTitle}</h2>
+          <p class="lead">{t.areasLead}</p>
+          <p class="more">{t.areasMore} <a href="#contact">{t.nav.contact} →</a></p>
+        </header>
+        <ol class="practice">
           {t.areas.map((a, i) => (
             <li>
-              <h3><a href={servicePath(lang, services[i].slug)}>{a.title}</a></h3>
-              <p>{a.body}</p>
-              <span class="go" aria-hidden="true">→</span>
+              <a href={servicePath(lang, services[i].slug)}>
+                <span class="no">{pad(i + 1)}</span>
+                <span class="txt"><strong>{a.title}</strong><span>{a.body}</span></span>
+                <span class="arrow" aria-hidden="true">→</span>
+              </a>
             </li>
           ))}
-        </ul>
-        <p class="more">{t.areasMore} <a href="#contact">{t.nav.contact} →</a></p>
+        </ol>
       </div>
     </section>
 
-    <section class="band deep" id="how">
+    <section class="band dark" id="how">
       <div class="wrap">
         <h2>{t.howTitle}</h2>
         <ol class="steps">
           {t.steps.map((s, i) => (
             <li>
-              <span class="num" aria-hidden="true">{i + 1}</span>
+              <span class="no">{pad(i + 1)}</span>
               <h3>{s.title}</h3>
               <p>{s.body}</p>
             </li>
@@ -86,25 +80,59 @@ const t = ui[lang];
 
     <section class="band" id="about">
       <div class="wrap about">
-        <picture class="about-photo">
-          <source type="image/webp" srcset="/images/aziza-about-480.webp 480w, /images/aziza-about-800.webp 800w" sizes="(max-width: 860px) 90vw, 360px" />
-          <img src="/images/aziza-about-800.jpg" srcset="/images/aziza-about-480.jpg 480w, /images/aziza-about-800.jpg 800w" sizes="(max-width: 860px) 90vw, 360px" width="800" height="1000" alt="Aziza Rajabova" loading="lazy" decoding="async" />
-        </picture>
-        <div>
-          <h2>{t.aboutTitle}</h2>
-          {t.aboutBody.map((p) => <p class="body">{p}</p>)}
+        <div class="about-media">
+          <picture>
+            <source type="image/webp" srcset="/images/aziza-about-480.webp 480w, /images/aziza-about-800.webp 800w" sizes="(max-width: 860px) 90vw, 400px" />
+            <img src="/images/aziza-about-800.jpg" srcset="/images/aziza-about-480.jpg 480w, /images/aziza-about-800.jpg 800w" sizes="(max-width: 860px) 90vw, 400px" width="800" height="1000" alt="Aziza Rajabova" loading="lazy" decoding="async" />
+          </picture>
+          <blockquote>
+            <p>“{p.quote}”</p>
+            <cite>{p.quoteSource}</cite>
+          </blockquote>
         </div>
-        <dl class="facts">
-          {t.aboutFacts.map((f) => (
-            <div><dt>{f.label}</dt><dd>{f.value}</dd></div>
-          ))}
-        </dl>
+        <div class="about-text">
+          <h2>{t.aboutTitle}</h2>
+          {p.bio.map((para) => <p class="body">{para}</p>)}
+          <div class="cv">
+            <div>
+              <h3>{p.timelineTitle}</h3>
+              <ol class="timeline">
+                {p.timeline.map((x) => (<li><span class="yrs">{x.years}</span><strong>{x.title}</strong><span class="pl">{x.place}</span></li>))}
+              </ol>
+            </div>
+            <div>
+              <h3>{p.examsTitle}</h3>
+              <ul class="exams">{p.exams.map((e) => <li>{e}</li>)}</ul>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="band soft" id="faq">
-      <div class="wrap narrow">
-        <h2>{t.faqTitle}</h2>
+    <section class="band soft" id="publications">
+      <div class="wrap">
+        <div class="sec-row">
+          <h2>{p.pubTitle}</h2>
+          <p class="lead">{p.pubLead}</p>
+        </div>
+        <ol class="pubs">
+          {publications.map((x, i) => (
+            <li>
+              <span class="no">{pad(i + 1)}</span>
+              <div>
+                <span class="topic">{x.topic[lang]} · {x.journal}</span>
+                <a href={x.url} rel="noopener" target="_blank">{x.title}</a>
+              </div>
+              <a class="read" href={x.url} rel="noopener" target="_blank" aria-label={`${p.read}: ${x.title}`}>{p.read} ↗</a>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+
+    <section class="band" id="faq">
+      <div class="wrap split">
+        <header class="sec-head"><h2>{t.faqTitle}</h2></header>
         <div class="faq">
           {t.faq.map((f) => (
             <details>
@@ -116,10 +144,13 @@ const t = ui[lang];
       </div>
     </section>
 
-    <section class="band" id="contact">
-      <div class="wrap narrow">
-        <h2>{t.contactTitle}</h2>
-        <p class="lead">{t.contactLead}</p>
+    <section class="band dark" id="contact">
+      <div class="wrap split">
+        <header class="sec-head">
+          <h2>{t.contactTitle}</h2>
+          <p class="lead">{t.contactLead}</p>
+          <p class="langline"><span aria-hidden="true"></span>{p.langLine}</p>
+        </header>
         <form class="form" id="intake" novalidate>
           <label>{t.form.name}<input name="name" autocomplete="name" required /></label>
           <label>{t.form.contact}<input name="contact" autocomplete="email" required /><small>{t.form.contactHint}</small></label>
@@ -152,101 +183,130 @@ const t = ui[lang];
       f?.addEventListener('submit', (e) => {
         e.preventDefault();
         if (!f.reportValidity()) return;
-        const s = f.querySelector('.status') as HTMLElement;
-        s.hidden = false;
+        (f.querySelector('.status') as HTMLElement).hidden = false;
       });
     }
   </script>
 </Base>
 
 <style>
+  .eyebrow { color: var(--gold-2); font: 500 14px var(--sans); letter-spacing: .08em; margin-bottom: 22px; display: flex; align-items: center; gap: 14px; }
+  .eyebrow::before { content: ''; width: 36px; height: 1px; background: var(--gold); }
 
-  .hero { padding: clamp(40px, 7vw, 96px) 0 clamp(56px, 8vw, 104px); }
-  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
-  .role { color: var(--accent); font-weight: 600; font-size: 15px; margin-bottom: 18px; }
-  .hero-text .lead { margin-top: 22px; }
-  .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px; }
-  .btn-primary { color: light-dark(#fff, #062322); }
+  .hero { background: var(--deep); color: var(--on-deep); }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: clamp(36px, 6vw, 96px); align-items: center; padding-block: clamp(48px, 7vw, 104px); }
+  .hero h1 { color: var(--on-deep); }
+  .hero-lead { margin-top: 24px; font-size: 19px; color: var(--on-deep-muted); max-width: 56ch; }
+  .actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 36px; }
+  .btn-line { border-color: rgba(241, 237, 230, .35); color: var(--on-deep); }
+  .btn-line:hover { border-color: var(--gold-2); color: var(--gold-2); }
+  .langline { display: flex; align-items: center; gap: 12px; margin-top: 32px; font-size: 14px; color: var(--on-deep-muted); letter-spacing: .02em; }
+  .langline span { width: 8px; height: 8px; transform: rotate(45deg); border: 1px solid var(--gold); flex: none; }
 
-  .portrait { position: relative; margin: 0; padding: 28px 28px 0; }
-  .arch { position: relative; aspect-ratio: 300 / 380; border-radius: 999px 999px 18px 18px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(10, 30, 50, .55); }
-  .arch img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center top; }
-  .bubble { position: absolute; background: var(--paper); color: var(--ink); border: 1px solid var(--line); padding: 10px 16px; border-radius: 16px; font: 500 16px var(--serif); box-shadow: 0 12px 28px -14px rgba(10, 30, 50, .4); white-space: nowrap; animation: rise .7s ease-out both; }
-  .bubble::after { content: ''; position: absolute; width: 12px; height: 12px; background: inherit; border: inherit; border-top: 0; border-left: 0; transform: rotate(45deg); }
-  .b1 { top: 12%; left: -2%; animation-delay: .1s; } .b1::after { bottom: -7px; right: 22px; }
-  .b2 { top: 40%; right: -4%; animation-delay: .35s; } .b2::after { bottom: -7px; left: 22px; }
-  .b3 { bottom: 16%; left: -6%; animation-delay: .6s; background: var(--accent); color: light-dark(#fff, #062322); border-color: transparent; } .b3::after { bottom: -7px; right: 26px; }
-  @keyframes rise { from { opacity: 0; transform: translateY(10px); } }
-  @media (prefers-reduced-motion: reduce) { .bubble { animation: none; } }
+  .plate { position: relative; margin: 0; justify-self: end; width: 100%; max-width: 440px; }
+  .frame { position: relative; }
+  .frame::before { content: ''; position: absolute; inset: -14px 14px 14px -14px; border: 1px solid var(--gold); pointer-events: none; }
+  .plate img { position: relative; display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+  .plate figcaption { position: relative; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 18px 0 0; font-size: 13px; color: var(--on-deep-muted); }
+  .plate figcaption strong { font: italic 500 16px var(--serif); color: var(--on-deep); }
 
-  .langband { background: var(--deep); color: var(--on-deep); }
-  .langband .lead { color: #c4ced8; margin-top: 14px; }
-  .lang-cards { list-style: none; padding: 0; margin: 40px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-  .lang-cards li { border: 1px solid rgba(255, 255, 255, .16); border-radius: 18px; padding: 26px; }
-  .lang-cards h3 { font-size: 26px; margin-bottom: 8px; }
-  .lang-cards p { color: #c4ced8; }
+  .creds { background: var(--deep-2); border-top: 1px solid rgba(184, 149, 90, .3); }
+  .creds ul { list-style: none; margin: 0 auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .creds li { padding: 26px 24px; border-left: 1px solid rgba(255, 255, 255, .08); display: grid; gap: 4px; }
+  .creds li:first-child { border-left: 0; padding-left: 0; }
+  .creds strong { font: 500 26px/1.1 var(--serif); color: var(--gold-2); }
+  .creds span { font-size: 14px; color: var(--on-deep-muted); }
 
-  #areas .lead { margin-top: 14px; }
-  .areas { list-style: none; padding: 0; margin: 40px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-  .areas li { position: relative; background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 28px 56px 28px 28px; transition: border-color .2s; }
-  .areas li:hover { border-color: var(--accent); }
-  .areas h3 a { text-decoration: none; }
-  .areas h3 a::after { content: ''; position: absolute; inset: 0; border-radius: 18px; }
-  .go { position: absolute; right: 24px; top: 28px; color: var(--accent); font-size: 22px; }
-  .areas h3 { margin-bottom: 8px; }
-  .areas p { color: var(--muted); }
-  .more { margin-top: 28px; color: var(--muted); }
+  .split { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.4fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
+  .sec-head .lead { margin-top: 16px; }
+  .more { margin-top: 24px; color: var(--muted); font-size: 15px; }
   .more a { color: var(--accent); font-weight: 600; text-decoration: none; }
 
-  .deep { background: var(--accent-soft); }
-  .steps { list-style: none; padding: 0; margin: 40px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
-  .num { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--accent); color: light-dark(#fff, #062322); font: 600 18px var(--serif); margin-bottom: 16px; }
-  .steps h3 { margin-bottom: 8px; }
-  .steps p { color: var(--muted); }
+  .practice { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+  .practice li { border-bottom: 1px solid var(--line); }
+  .practice a { display: grid; grid-template-columns: 56px minmax(0, 1fr) 32px; gap: 16px; align-items: baseline; padding: 26px 0; text-decoration: none; }
+  .practice .no, .steps .no, .pubs .no { font: italic 500 18px var(--serif); color: var(--accent); }
+  .practice strong { display: block; font: 500 24px/1.25 var(--serif); margin-bottom: 6px; }
+  .practice .txt > span { color: var(--muted); }
+  .practice .arrow { color: var(--accent); font-size: 20px; transition: transform .2s; }
+  .practice a:hover strong { color: var(--accent); }
+  .practice a:hover .arrow { transform: translateX(4px); }
 
-  .about { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 80px); align-items: start; }
-  .about-photo img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 24px 48px -28px rgba(10, 30, 50, .5); }
-  .about .body { margin-top: 18px; max-width: 62ch; }
-  .facts { margin: 0; background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 8px 26px; }
-  .facts div { display: flex; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
-  .facts div:last-child { border-bottom: 0; }
-  .facts dt { color: var(--muted); }
-  .facts dd { margin: 0; font-weight: 600; text-align: right; }
+  .dark { background: var(--deep); color: var(--on-deep); }
+  .dark h2 { color: var(--on-deep); }
+  .dark .lead { color: var(--on-deep-muted); }
+  .steps { list-style: none; padding: 0; margin: 48px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
+  .steps li { border-top: 1px solid var(--gold); padding-top: 22px; }
+  .steps .no { color: var(--gold-2); display: block; margin-bottom: 14px; }
+  .steps h3 { color: var(--on-deep); margin-bottom: 10px; }
+  .steps p { color: var(--on-deep-muted); }
 
-  .soft { background: light-dark(#f3f1ea, #12202c); }
-  .narrow { max-width: 780px; }
-  .faq { margin-top: 32px; border-top: 1px solid var(--line); }
+  .about { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
+  .about-media img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+  blockquote { margin: 28px 0 0; padding-left: 22px; border-left: 2px solid var(--gold); }
+  blockquote p { font: italic 500 22px/1.35 var(--serif); }
+  blockquote cite { display: block; margin-top: 10px; font: normal 13px var(--sans); color: var(--muted); }
+  .about-text .body { margin-top: 18px; max-width: 66ch; }
+  .cv { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; margin-top: 44px; padding-top: 32px; border-top: 1px solid var(--line); }
+  .cv h3 { font-size: 20px; margin-bottom: 18px; }
+  .timeline, .exams { list-style: none; padding: 0; margin: 0; display: grid; gap: 18px; }
+  .timeline li { display: grid; gap: 2px; }
+  .yrs { font-size: 13px; color: var(--accent); font-weight: 600; letter-spacing: .03em; white-space: nowrap; }
+  .timeline strong { font-weight: 600; }
+  .pl { font-size: 15px; color: var(--muted); }
+  .exams li { padding-left: 22px; position: relative; }
+  .exams li::before { content: ''; position: absolute; left: 0; top: 9px; width: 7px; height: 7px; transform: rotate(45deg); border: 1px solid var(--accent); }
+
+  .soft { background: var(--accent-soft); }
+  .sec-row { display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; }
+  .sec-row .lead { max-width: 52ch; }
+  .pubs { list-style: none; padding: 0; margin: 40px 0 0; border-top: 1px solid var(--line); }
+  .pubs li { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 16px; align-items: baseline; padding: 24px 0; border-bottom: 1px solid var(--line); }
+  .topic { display: block; font-size: 13px; color: var(--muted); margin-bottom: 6px; letter-spacing: .02em; }
+  .pubs div a { font: 500 20px/1.35 var(--serif); text-decoration: none; }
+  .pubs div a:hover { color: var(--accent); }
+  .read { font-size: 14px; font-weight: 600; color: var(--accent); text-decoration: none; white-space: nowrap; }
+
+  .faq { border-top: 1px solid var(--line); }
   .faq details { border-bottom: 1px solid var(--line); }
-  .faq summary { cursor: pointer; padding: 20px 36px 20px 0; font: 600 19px/1.35 var(--serif); list-style: none; position: relative; }
+  .faq summary { cursor: pointer; padding: 22px 40px 22px 0; font: 500 20px/1.35 var(--serif); list-style: none; position: relative; }
   .faq summary::-webkit-details-marker { display: none; }
-  .faq summary::after { content: '+'; position: absolute; right: 4px; top: 16px; font: 400 26px var(--sans); color: var(--accent); }
+  .faq summary::after { content: '+'; position: absolute; right: 4px; top: 18px; font: 300 28px var(--sans); color: var(--accent); }
   .faq details[open] summary::after { content: '−'; }
-  .faq details p { padding: 0 0 22px; color: var(--muted); max-width: 64ch; }
+  .faq details p { padding: 0 0 24px; color: var(--muted); max-width: 64ch; }
 
-  .form { margin-top: 32px; display: grid; gap: 20px; background: var(--paper); border: 1px solid var(--line); border-radius: 20px; padding: clamp(20px, 4vw, 36px); }
-  .form label { display: grid; gap: 8px; font-weight: 600; font-size: 15px; }
-  .form small { font-weight: 400; color: var(--muted); font-size: 14px; }
-  .form input:not([type='checkbox']), .form select, .form textarea { font: 16px var(--sans); color: var(--ink); background: var(--bg); border: 1.5px solid var(--line); border-radius: 12px; padding: 12px 14px; min-height: 48px; width: 100%; }
-  .form input:focus, .form select:focus, .form textarea:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px var(--accent-soft); }
+  .form { display: grid; gap: 20px; background: var(--deep-2); border: 1px solid rgba(184, 149, 90, .3); padding: clamp(22px, 4vw, 40px); }
+  .form label { display: grid; gap: 8px; font-weight: 500; font-size: 15px; color: var(--on-deep); }
+  .form small { font-weight: 400; color: var(--on-deep-muted); font-size: 13px; }
+  .form input:not([type='checkbox']), .form select, .form textarea { font: 16px var(--sans); color: var(--on-deep); background: var(--deep); border: 1px solid rgba(241, 237, 230, .18); border-radius: 2px; padding: 12px 14px; min-height: 48px; width: 100%; }
+  .form option { color: #111; }
+  .form input:focus, .form select:focus, .form textarea:focus { border-color: var(--gold-2); outline: none; box-shadow: 0 0 0 3px rgba(212, 180, 124, .2); }
   .form .row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-  .form .check { display: flex; gap: 12px; align-items: flex-start; font-weight: 400; }
-  .form .check input { width: 22px; height: 22px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+  .form .check { display: flex; gap: 12px; align-items: flex-start; font-weight: 400; color: var(--on-deep-muted); }
+  .form .check input { width: 20px; height: 20px; margin-top: 3px; accent-color: var(--gold); flex: none; }
   .form button { justify-self: start; }
-  .status { background: #fff4c2; color: #3b3000; border-radius: 12px; padding: 12px 16px; font-size: 15px; }
+  .status { background: #fff4c2; color: #3b3000; padding: 12px 16px; font-size: 15px; }
 
-
+  @media (max-width: 960px) {
+    .creds ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .creds li:nth-child(3) { border-left: 0; padding-left: 0; }
+    .creds li:nth-child(n+3) { border-top: 1px solid rgba(255, 255, 255, .08); }
+  }
   @media (max-width: 860px) {
-    .hero-grid, .about { grid-template-columns: minmax(0, 1fr); }
-    .about-photo { max-width: 360px; }
-    .portrait { max-width: 380px; width: 100%; justify-self: center; }
-    .lang-cards, .steps { grid-template-columns: minmax(0, 1fr); }
+    .hero-grid, .split, .about, .cv { grid-template-columns: minmax(0, 1fr); }
+    .plate { justify-self: start; max-width: 360px; width: calc(100% - 14px); margin: 14px 0 0 14px; }
+    .about-media { max-width: 380px; }
+    .steps { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   }
   @media (max-width: 600px) {
-    body { font-size: 16px; }
-    .lead { font-size: 17px; }
-    .areas, .form .row { grid-template-columns: minmax(0, 1fr); }
-      .portrait { max-width: 300px; }
-    .bubble { font-size: 14px; padding: 8px 12px; }
-    .b2 { right: 0; } .b3 { left: 0; }
+    .hero-lead { font-size: 17px; }
+    .practice a, .pubs li { grid-template-columns: 40px minmax(0, 1fr); }
+    .practice .arrow { display: none; }
+    .pubs .read { grid-column: 2; }
+    .practice strong { font-size: 21px; }
+    .form .row { grid-template-columns: minmax(0, 1fr); }
+    .creds li { padding: 20px 14px 20px 0; }
+    .creds li + li { padding-left: 14px; }
+    .creds li:nth-child(3) { padding-left: 0; }
   }
 </style>

@@ -46,14 +46,14 @@ type Copy = {
 export const ui: Record<Lang, Copy> = {
   en: {
     htmlLang: 'en',
-    metaTitle: 'Aziza Rajabova · Attorney in New York · English, Russian, Uzbek',
+    metaTitle: 'Aziza Rajabova · International Lawyer, New York · English, Russian, Uzbek',
     metaDescription:
-      'Aziza Rajabova helps clients in New York in English, Russian and Uzbek. Clear explanations, a direct line to your lawyer, and a simple first step.',
-    nav: { areas: 'Practice areas', about: 'About', how: 'How it works', faq: 'Questions', contact: 'Contact' },
-    role: 'Attorney · New York',
-    heroTitle: 'Legal help you can understand, in the language you think in.',
+      'Aziza Rajabova advises individuals and families on U.S. immigration and New York family law, in English, Russian and Uzbek.',
+    nav: { areas: 'Practice areas', about: 'About', how: 'Publications', faq: 'Questions', contact: 'Contact' },
+    role: 'International Lawyer · New York',
+    heroTitle: 'U.S. immigration and New York family law, explained in your language.',
     heroLead:
-      'I work with individuals and families in English, Russian and Uzbek. You explain your situation in your own words; I explain your options plainly and tell you what the next step is.',
+      'Aziza Rajabova advises individuals and families from the first question to the final filing, with clear explanations and careful preparation at every step.',
     heroCta: 'Request a consultation',
     heroSecondary: 'See practice areas',
     portraitNote: 'Portrait coming soon',
@@ -65,7 +65,7 @@ export const ui: Record<Lang, Copy> = {
       { title: 'Русский', body: 'Консультации и разъяснения на русском языке.' },
       { title: 'Oʻzbekcha', body: 'Maslahat va tushuntirishlar oʻzbek tilida.' },
     ],
-    areasTitle: 'How I can help',
+    areasTitle: 'Practice areas',
     areasLead: 'U.S. immigration and New York family law, and the questions where the two meet.',
     areas: [
       { title: "Family immigration", body: "Marriage-based green cards, K-1 fiancé(e) visas and I-130 petitions for relatives." },
@@ -73,8 +73,8 @@ export const ui: Record<Lang, Copy> = {
       { title: "New York family law", body: "Divorce, separation and agreements, handled with discretion." },
       { title: "Divorce & immigration status", body: "Conditional green card and divorce: what the I-751 waiver means for you." },
     ],
-    areasMore: 'Not sure your situation fits? Write anyway and I will tell you honestly.',
-    howTitle: 'What happens next',
+    areasMore: 'Not sure your situation fits? Write anyway and you will get an honest answer.',
+    howTitle: 'How we work',
     steps: [
       { title: 'You send a short note', body: 'A few lines about your situation are enough. Please do not send confidential details yet.' },
       { title: 'We reply in your language', body: 'Usually within one business day, to arrange a first conversation.' },
@@ -97,7 +97,7 @@ export const ui: Record<Lang, Copy> = {
       { q: 'Do you meet online?', a: 'Yes, by video call or in person at the office, whichever suits you.' },
       { q: 'Does sending the form make me a client?', a: 'No. An attorney-client relationship begins only after we have both agreed to it in writing.' },
     ],
-    contactTitle: 'Tell me briefly what is going on',
+    contactTitle: 'Request a consultation',
     contactLead: 'Keep it short and general. We will reply to arrange a conversation.',
     form: {
       name: 'Your name', contact: 'Email or phone', contactHint: 'However you prefer to be reached.',
@@ -117,14 +117,14 @@ export const ui: Record<Lang, Copy> = {
 
   ru: {
     htmlLang: 'ru',
-    metaTitle: 'Азиза Раджабова · Адвокат в Нью-Йорке · русский, английский, узбекский',
+    metaTitle: 'Азиза Раджабова · Международный юрист, Нью-Йорк · русский, английский, узбекский',
     metaDescription:
-      'Азиза Раджабова помогает клиентам в Нью-Йорке на русском, английском и узбекском языках. Понятные объяснения и ясный следующий шаг.',
-    nav: { areas: 'Услуги', about: 'Обо мне', how: 'Как это работает', faq: 'Вопросы', contact: 'Связаться' },
-    role: 'Адвокат · Нью-Йорк',
-    heroTitle: 'Юридическая помощь, понятная вам, на языке, на котором вы думаете.',
+      'Азиза Раджабова консультирует частных лиц и семьи по иммиграционному праву США и семейному праву Нью-Йорка на русском, английском и узбекском языках.',
+    nav: { areas: 'Услуги', about: 'Об Азизе', how: 'Публикации', faq: 'Вопросы', contact: 'Связаться' },
+    role: 'Международный юрист · Нью-Йорк',
+    heroTitle: 'Иммиграционное право США и семейное право Нью-Йорка на понятном вам языке.',
     heroLead:
-      'Я работаю с частными лицами и семьями на русском, английском и узбекском языках. Вы рассказываете о ситуации своими словами, я простым языком объясняю варианты и следующий шаг.',
+      'Азиза Раджабова сопровождает частных лиц и семьи от первого вопроса до подачи документов, с ясными объяснениями и тщательной подготовкой на каждом этапе.',
     heroCta: 'Записаться на консультацию',
     heroSecondary: 'Посмотреть услуги',
     portraitNote: 'Скоро здесь будет фото',
@@ -136,7 +136,7 @@ export const ui: Record<Lang, Copy> = {
       { title: 'Русский', body: 'Консультации и разъяснения на русском языке.' },
       { title: 'Oʻzbekcha', body: 'Maslahat va tushuntirishlar oʻzbek tilida.' },
     ],
-    areasTitle: 'Чем я могу помочь',
+    areasTitle: 'Направления практики',
     areasLead: 'Иммиграционное право США и семейное право Нью-Йорка, и вопросы на их стыке.',
     areas: [
       { title: "Семейная иммиграция", body: "Грин-карта через брак, виза невесты K-1 и петиции I-130 для родственников." },
@@ -144,8 +144,8 @@ export const ui: Record<Lang, Copy> = {
       { title: "Семейное право Нью-Йорка", body: "Развод, раздельное проживание и соглашения, конфиденциально." },
       { title: "Развод и иммиграционный статус", body: "Условная грин-карта и развод: что означает для вас I-751 waiver." },
     ],
-    areasMore: 'Не уверены, подходит ли ваша ситуация? Напишите, и я честно отвечу.',
-    howTitle: 'Что будет дальше',
+    areasMore: 'Не уверены, подходит ли ваша ситуация? Напишите, и вы получите честный ответ.',
+    howTitle: 'Как мы работаем',
     steps: [
       { title: 'Вы пишете короткое сообщение', body: 'Достаточно нескольких строк. Пожалуйста, пока не присылайте конфиденциальные данные.' },
       { title: 'Мы отвечаем на вашем языке', body: 'Обычно в течение одного рабочего дня, чтобы договориться о первой беседе.' },
@@ -168,7 +168,7 @@ export const ui: Record<Lang, Copy> = {
       { q: 'Можно ли встретиться онлайн?', a: 'Да, по видеосвязи или лично в офисе, как вам удобнее.' },
       { q: 'Становлюсь ли я клиентом, отправив форму?', a: 'Нет. Отношения адвоката и клиента начинаются только после письменного согласия обеих сторон.' },
     ],
-    contactTitle: 'Коротко опишите ситуацию',
+    contactTitle: 'Записаться на консультацию',
     contactLead: 'Пишите кратко и в общих словах. Мы ответим, чтобы договориться о беседе.',
     form: {
       name: 'Ваше имя', contact: 'Email или телефон', contactHint: 'Как вам удобнее, чтобы с вами связались.',
@@ -188,14 +188,14 @@ export const ui: Record<Lang, Copy> = {
 
   uz: {
     htmlLang: 'uz-Latn',
-    metaTitle: 'Aziza Rajabova · Nyu-Yorkdagi advokat · oʻzbek, rus, ingliz tillarida',
+    metaTitle: 'Aziza Rajabova · Xalqaro huquqshunos, Nyu-York · oʻzbek, rus, ingliz tillarida',
     metaDescription:
-      'Aziza Rajabova Nyu-Yorkdagi mijozlarga oʻzbek, rus va ingliz tillarida yordam beradi. Tushunarli izohlar va aniq keyingi qadam.',
-    nav: { areas: 'Xizmatlar', about: 'Men haqimda', how: 'Qanday ishlaydi', faq: 'Savollar', contact: 'Bogʻlanish' },
-    role: 'Advokat · Nyu-York',
-    heroTitle: 'Oʻzingiz oʻylaydigan tilda, tushunarli huquqiy yordam.',
+      'Aziza Rajabova jismoniy shaxslar va oilalarga AQSH immigratsiya huquqi va Nyu-York oila huquqi boʻyicha oʻzbek, rus va ingliz tillarida maslahat beradi.',
+    nav: { areas: 'Xizmatlar', about: 'Aziza haqida', how: 'Nashrlar', faq: 'Savollar', contact: 'Bogʻlanish' },
+    role: 'Xalqaro huquqshunos · Nyu-York',
+    heroTitle: 'AQSH immigratsiya huquqi va Nyu-York oila huquqi, oʻz tilingizda.',
     heroLead:
-      'Men jismoniy shaxslar va oilalar bilan oʻzbek, rus va ingliz tillarida ishlayman. Siz vaziyatingizni oʻz soʻzlaringiz bilan aytasiz, men esa imkoniyatlaringizni va keyingi qadamni oddiy tilda tushuntiraman.',
+      'Aziza Rajabova jismoniy shaxslar va oilalarga birinchi savoldan hujjat topshirishgacha hamroh boʻladi, har bir bosqichda aniq tushuntirish va puxta tayyorgarlik bilan.',
     heroCta: 'Maslahatga yozilish',
     heroSecondary: 'Xizmatlarni koʻrish',
     portraitNote: 'Tez orada surat qoʻshiladi',
@@ -207,7 +207,7 @@ export const ui: Record<Lang, Copy> = {
       { title: 'Русский', body: 'Консультации и разъяснения на русском языке.' },
       { title: 'Oʻzbekcha', body: 'Maslahat va tushuntirishlar oʻzbek tilida.' },
     ],
-    areasTitle: 'Qanday yordam bera olaman',
+    areasTitle: 'Amaliyot yoʻnalishlari',
     areasLead: 'AQSH immigratsiya huquqi va Nyu-York oila huquqi, hamda ular kesishgan masalalar.',
     areas: [
       { title: "Oilaviy immigratsiya", body: "Nikoh orqali grin karta, K-1 kelin-kuyov vizasi va qarindoshlar uchun I-130 petitsiyalari." },
@@ -215,8 +215,8 @@ export const ui: Record<Lang, Copy> = {
       { title: "Nyu-York oila huquqi", body: "Ajrashish, alohida yashash va kelishuvlar, maxfiylikka rioya qilgan holda." },
       { title: "Ajrashish va immigratsiya maqomi", body: "Shartli grin karta va ajrashish: I-751 waiver siz uchun nimani anglatadi." },
     ],
-    areasMore: 'Vaziyatingiz mos kelishiga ishonchingiz komil emasmi? Baribir yozing, sizga ochiq javob beraman.',
-    howTitle: 'Keyin nima boʻladi',
+    areasMore: 'Vaziyatingiz mos kelishiga ishonchingiz komil emasmi? Baribir yozing, sizga ochiq javob beriladi.',
+    howTitle: 'Qanday ishlaymiz',
     steps: [
       { title: 'Siz qisqa xabar yuborasiz', body: 'Bir necha qator yetarli. Iltimos, hozircha maxfiy maʼlumotlarni yubormang.' },
       { title: 'Sizning tilingizda javob beramiz', body: 'Odatda bir ish kuni ichida, birinchi suhbatni kelishib olish uchun.' },
@@ -239,7 +239,7 @@ export const ui: Record<Lang, Copy> = {
       { q: 'Onlayn uchrashsa boʻladimi?', a: 'Ha, video qoʻngʻiroq orqali yoki ofisda, sizga qanday qulay boʻlsa.' },
       { q: 'Shaklni yuborsam, mijozga aylanamanmi?', a: 'Yoʻq. Advokat va mijoz munosabatlari faqat ikki tomon yozma ravishda kelishgandan keyin boshlanadi.' },
     ],
-    contactTitle: 'Vaziyatingizni qisqacha yozing',
+    contactTitle: 'Maslahatga yozilish',
     contactLead: 'Qisqa va umumiy yozing. Suhbatni kelishib olish uchun javob beramiz.',
     form: {
       name: 'Ismingiz', contact: 'Email yoki telefon', contactHint: 'Siz bilan qanday bogʻlanish qulay boʻlsa.',

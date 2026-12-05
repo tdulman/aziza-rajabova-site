@@ -9,15 +9,16 @@ const home = paths[lang];
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href={home}>
-      <span class="mono" aria-hidden="true">AR</span>
+      <span class="mono" aria-hidden="true">A.R.</span>
       <span><strong>Aziza Rajabova</strong><small>{t.role}</small></span>
     </a>
     <nav class="nav" aria-label="Main">
       <a href={`${home}#areas`}>{t.nav.areas}</a>
       <a href={`${home}#about`}>{t.nav.about}</a>
+      <a href={`${home}#publications`}>{t.nav.how}</a>
       <a href={`${home}#faq`}>{t.nav.faq}</a>
-      <a href={`${home}#contact`}>{t.nav.contact}</a>
     </nav>
+    <a class="cta" href={`${home}#contact`}>{t.nav.contact}</a>
     <div class="langs" role="group" aria-label="Language">
       {(Object.keys(languages) as Lang[]).map((l) => (
         <a href={alternates?.[l] ?? paths[l]} hreflang={ui[l].htmlLang} lang={ui[l].htmlLang} aria-current={l === lang ? 'page' : undefined}>
@@ -30,18 +31,21 @@ const home = paths[lang];
 
 <style>
   .draft { background: #f4d35e; color: #2a2200; font: 500 13px/1.4 var(--sans); text-align: center; padding: 7px 16px; }
-  .top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
-  .bar { display: flex; align-items: center; gap: 24px; min-height: 68px; flex-wrap: wrap; padding-block: 8px; }
-  .brand { display: flex; gap: 12px; align-items: center; text-decoration: none; margin-right: auto; }
-  .brand strong { display: block; font: 600 18px/1.2 var(--serif); }
-  .brand small { display: block; font-size: 13px; color: var(--muted); }
-  .mono { width: 40px; height: 40px; border-radius: 10px; background: var(--deep); color: var(--on-deep); display: grid; place-items: center; font: 600 16px var(--serif); flex: none; }
-  .nav { display: flex; gap: 22px; }
-  .nav a { text-decoration: none; font-size: 15px; color: var(--muted); padding: 10px 0; }
-  .nav a:hover { color: var(--ink); }
-  .langs { display: flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
-  .langs a { min-width: 44px; min-height: 36px; display: grid; place-items: center; font: 600 13px var(--sans); text-decoration: none; border-radius: 999px; color: var(--muted); }
-  .langs a[aria-current='page'] { background: var(--deep); color: var(--on-deep); }
-  @media (max-width: 860px) { .nav { display: none; } }
-  @media (max-width: 600px) { .brand small { display: none; } }
+  .top { position: sticky; top: 0; z-index: 10; background: var(--deep); color: var(--on-deep); border-bottom: 1px solid rgba(184, 149, 90, .35); }
+  .bar { display: flex; align-items: center; gap: 28px; min-height: 76px; flex-wrap: wrap; padding-block: 10px; }
+  .brand { display: flex; gap: 14px; align-items: center; text-decoration: none; margin-right: auto; color: var(--on-deep); }
+  .brand strong { display: block; font: 500 20px/1.2 var(--serif); letter-spacing: .01em; }
+  .brand small { display: block; font-size: 12px; color: var(--on-deep-muted); letter-spacing: .04em; margin-top: 2px; }
+  .mono { width: 46px; height: 46px; border: 1px solid var(--gold); color: var(--gold-2); display: grid; place-items: center; font: italic 500 16px var(--serif); flex: none; }
+  .nav { display: flex; gap: 26px; }
+  .nav a { text-decoration: none; font-size: 15px; color: var(--on-deep-muted); padding: 10px 0; }
+  .nav a:hover { color: var(--on-deep); }
+  .cta { text-decoration: none; font: 600 14px var(--sans); color: var(--deep); background: var(--gold); padding: 11px 18px; border-radius: 2px; }
+  .cta:hover { background: var(--gold-2); }
+  .langs { display: flex; gap: 2px; }
+  .langs a { min-width: 40px; min-height: 40px; display: grid; place-items: center; font: 600 12px var(--sans); letter-spacing: .06em; text-decoration: none; color: var(--on-deep-muted); border-bottom: 1px solid transparent; }
+  .langs a:hover { color: var(--on-deep); }
+  .langs a[aria-current='page'] { color: var(--gold-2); border-bottom-color: var(--gold); }
+  @media (max-width: 1020px) { .nav { display: none; } }
+  @media (max-width: 600px) { .brand small, .cta { display: none; } .bar { gap: 12px; } }
 </style>
