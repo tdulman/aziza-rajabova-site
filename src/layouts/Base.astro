@@ -1,0 +1,79 @@
+---
+import { ui, paths, languages, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = ui[lang];
+const site = Astro.site ?? new URL('https://example.com');
+---
+<!DOCTYPE html>
+<html lang={t.htmlLang}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{t.metaTitle}</title>
+  <meta name="description" content={t.metaDescription} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href={new URL(paths[lang], site)} />
+  {Object.keys(languages).map((l) => (
+    <link rel="alternate" hreflang={ui[l as Lang].htmlLang} href={new URL(paths[l as Lang], site)} />
+  ))}
+  <link rel="alternate" hreflang="x-default" href={new URL('/', site)} />
+  <meta property="og:title" content={t.metaTitle} />
+  <meta property="og:description" content={t.metaDescription} />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap&subset=latin,latin-ext,cyrillic"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <slot />
+</body>
+</html>
+
+<style is:global>
+  /*
+  VOICE: warm, plain-spoken, trustworthy; a person first, a firm second.
+  IDEA: the first conversation: three greetings around one face.
+  PICTURE: tall arched portrait frame with speech cards in EN / RU / UZ.
+  COLOUR and TYPE: deep harbour blue fields, paper white, Samarkand turquoise accent; Source Serif 4 + Inter.
+  LAYOUT: generous single column bands, hero split on wide screens, stacked on phones.
+  */
+  :root {
+    color-scheme: light dark;
+    --bg: light-dark(#fbfaf7, #0f1a24);
+    --paper: light-dark(#ffffff, #152431);
+    --ink: light-dark(#14212e, #eef1f4);
+    --muted: light-dark(#4d5b69, #a9b6c2);
+    --line: light-dark(#e3e1da, #26394a);
+    --deep: light-dark(#16324a, #1a3650);
+    --on-deep: #f3f1ec;
+    --accent: light-dark(#0b7d7a, #4cc7c0);
+    --accent-soft: light-dark(#dff1ef, #133a3b);
+    --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+    --sans: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  }
+  :root[data-theme='light'] { color-scheme: light; }
+  :root[data-theme='dark'] { color-scheme: dark; }
+  * { box-sizing: border-box; min-width: 0; }
+  html { scroll-padding-top: 80px; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 var(--sans); overflow-x: clip; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.12; text-wrap: balance; margin: 0; }
+  h1 { font-size: clamp(34px, 5vw, 54px); letter-spacing: -0.01em; }
+  h2 { font-size: clamp(28px, 3.4vw, 40px); }
+  h3 { font-size: 21px; }
+  p { margin: 0; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 max(5vw, 18px); }
+  .band { padding: clamp(56px, 8vw, 112px) 0; }
+  .lead { font-size: 19px; color: var(--muted); max-width: 62ch; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 999px; font: 600 16px var(--sans); text-decoration: none; border: 1.5px solid transparent; cursor: pointer; }
+  .btn-primary { background: var(--accent); color: #fff; }
+  .btn-primary:hover { filter: brightness(1.08); }
+  .btn-ghost { border-color: var(--line); color: var(--ink); background: transparent; }
+  .btn-ghost:hover { border-color: var(--ink); }
+</style>
