@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from './Header.astro';
+import Footer from './Footer.astro';
+import { languages, privacyPath, type Lang } from '../i18n/ui';
+import { privacy } from '../i18n/privacy';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = privacy[lang];
+const alternates = Object.fromEntries((Object.keys(languages) as Lang[]).map((l) => [l, privacyPath(l)])) as Record<Lang, string>;
+---
+<Base lang={lang} title={`${t.title} · Aziza Rajabova`} description={t.title} alternates={alternates}>
+  <Header lang={lang} alternates={alternates} />
+  <main class="band">
+    <article class="wrap doc">
+      <h1>{t.title}</h1>
+      <p class="upd">{t.updated}</p>
+      {t.sections.map((s) => (<section><h2>{s.h}</h2>{s.p.map((x) => <p>{x}</p>)}</section>))}
+    </article>
+  </main>
+  <Footer lang={lang} />
+</Base>
+<style>
+  .doc { max-width: 760px; }
+  .upd { color: var(--muted); font-size: 14px; margin-top: 12px; }
+  .doc section { margin-top: 36px; }
+  .doc h2 { font-size: 24px; margin-bottom: 10px; }
+  .doc p + p { margin-top: 10px; }
+</style>

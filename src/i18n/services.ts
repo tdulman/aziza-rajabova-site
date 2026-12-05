@@ -218,7 +218,7 @@ export const services: Service[] = [
     en: {
       title: 'Divorce & immigration status',
       metaDescription: 'Divorce with a conditional green card, the I-751 waiver and the I-864 sponsorship, explained in English, Russian or Uzbek.',
-      intro: 'When a marriage ends, immigration questions often follow: what happens to a conditional green card, or to a spouse who sponsored someone. Family lawyers and immigration lawyers usually see only half of the picture. I look at both together.',
+      intro: 'When a marriage ends, immigration questions often follow: what happens to a conditional green card, or to a spouse who sponsored someone. These two areas often affect each other, so I look at both together.',
       who: [
         'People with a two-year conditional green card whose marriage is ending',
         'Sponsors who signed an affidavit of support (Form I-864) for a spouse',
@@ -239,7 +239,7 @@ export const services: Service[] = [
     ru: {
       title: 'Развод и иммиграционный статус',
       metaDescription: 'Развод при условной грин-карте, I-751 waiver и спонсорство I-864, с объяснениями на русском, английском или узбекском.',
-      intro: 'Когда брак заканчивается, часто возникают иммиграционные вопросы: что будет с условной грин-картой или с супругом, который был спонсором. Семейные и иммиграционные адвокаты обычно видят только половину картины. Я рассматриваю обе стороны вместе.',
+      intro: 'Когда брак заканчивается, часто возникают иммиграционные вопросы: что будет с условной грин-картой или с супругом, который был спонсором. Эти две области часто влияют друг на друга, поэтому я рассматриваю их вместе.',
       who: [
         'Владельцы двухлетней условной грин-карты, чей брак распадается',
         'Спонсоры, подписавшие аффидевит о поддержке (форма I-864) за супруга',
@@ -260,7 +260,7 @@ export const services: Service[] = [
     uz: {
       title: 'Ajrashish va immigratsiya maqomi',
       metaDescription: 'Shartli grin karta bilan ajrashish, I-751 waiver va I-864 homiyligi, oʻzbek, rus yoki ingliz tilida tushuntiriladi.',
-      intro: 'Nikoh tugaganda koʻpincha immigratsiya savollari paydo boʻladi: shartli grin karta yoki homiy boʻlgan turmush oʻrtoq bilan nima boʻladi. Oila va immigratsiya advokatlari odatda manzaraning faqat yarmini koʻradi. Men ikkalasini birga koʻrib chiqaman.',
+      intro: 'Nikoh tugaganda koʻpincha immigratsiya savollari paydo boʻladi: shartli grin karta yoki homiy boʻlgan turmush oʻrtoq bilan nima boʻladi. Bu ikki soha koʻpincha bir-biriga taʼsir qiladi, shuning uchun men ularni birga koʻrib chiqaman.',
       who: [
         'Nikohi tugayotgan ikki yillik shartli grin karta egalari',
         'Turmush oʻrtogʻi uchun qoʻllab-quvvatlash affidevitini (I-864 shakli) imzolagan homiylar',
