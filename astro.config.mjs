@@ -13,5 +13,5 @@ export default defineConfig({
     routing: { prefixDefaultLocale: false },
   },
 
-  integrations: [sitemap()],
+  integrations: [sitemap({ i18n: { defaultLocale: 'en', locales: { en: 'en', ru: 'ru', uz: 'uz-Latn' } } })],
 });
