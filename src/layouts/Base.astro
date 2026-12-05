@@ -3,7 +3,7 @@ import '@fontsource/playfair-display/500.css';
 import '@fontsource/playfair-display/500-italic.css';
 import '@fontsource/playfair-display/600.css';
 import '@fontsource-variable/inter/wght.css';
-import { ui, paths, languages, type Lang } from '../i18n/ui';
+import { ui, paths, languages, LINKEDIN, type Lang } from '../i18n/ui';
 import { profile } from '../i18n/profile';
 interface Props { lang: Lang; title?: string; description?: string; alternates?: Record<Lang, string> }
 const { lang, title, description } = Astro.props;
@@ -30,15 +30,8 @@ const ld = {
         { '@type': 'CollegeOrUniversity', name: 'Penn State Law' },
         { '@type': 'CollegeOrUniversity', name: 'University of World Economy and Diplomacy' },
       ],
-      knowsAbout: ['U.S. immigration law', 'New York family law'],
-    },
-    {
-      '@type': 'LegalService',
-      name: 'Aziza Rajabova',
-      url: new URL(paths[lang], site).href,
-      areaServed: { '@type': 'State', name: 'New York' },
-      availableLanguage: ['English', 'Russian', 'Uzbek'],
-      employee: { '@id': new URL('/#aziza', site).href },
+      knowsAbout: ['U.S. immigration law', 'New York family law', 'Data privacy law'],
+      sameAs: [LINKEDIN],
     },
   ],
 };

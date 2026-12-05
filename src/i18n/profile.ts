@@ -35,8 +35,8 @@ export const profile: Record<Lang, Profile> = {
       { value: '5', label: 'Published articles' },
     ],
     bio: [
-      'Aziza Rajabova is a New York attorney who works with clients in English, Russian and Uzbek. Born in Jizzakh, Uzbekistan, she studied international law at the University of World Economy and Diplomacy in Tashkent and completed a legal internship in the consular department of Uzbekistan’s Ministry of Foreign Affairs.',
-      'She earned her LL.M. at Penn State Law on a scholarship and, in July 2025, passed the New York bar examination (UBE) on her first attempt, together with the MPRE and the New York Law Examination, and is admitted to practise law in New York. She joined a Manhattan law firm in 2023 as a law clerk, working on immigration, civil rights, real estate and corporate matters, and has practised there as an attorney since her admission in 2026. Consultation requests made through this site are reviewed by the firm, and any engagement is made with the firm in writing.',
+      'Aziza Rajabova is a New York attorney who speaks English, Russian and Uzbek. Born in Jizzakh, Uzbekistan, she studied international law at the University of World Economy and Diplomacy in Tashkent and completed a legal internship in the consular department of Uzbekistan’s Ministry of Foreign Affairs.',
+      'She earned her LL.M. at Penn State Law on a scholarship and, in July 2025, passed the New York bar examination (UBE) on her first attempt, together with the MPRE and the New York Law Examination, and is admitted to practise law in New York. She joined a Manhattan law firm in 2023 as a law clerk, working on immigration, civil rights, real estate and corporate matters, and has practised there as an attorney since her admission in 2026.',
       'Her research on artificial intelligence, privacy and data protection has been published in five journals.',
     ],
     quote: 'Law is not just legislation. It is trust.',
@@ -54,7 +54,7 @@ export const profile: Record<Lang, Profile> = {
     pubTitle: 'Publications',
     pubLead: 'Selected articles on artificial intelligence, privacy and data protection.',
     read: 'Read article',
-    langLine: 'Consultations in English, Russian and Uzbek',
+    langLine: 'English · Русский · Oʻzbekcha',
   },
   ru: {
     creds: [
@@ -64,8 +64,8 @@ export const profile: Record<Lang, Profile> = {
       { value: '5', label: 'Опубликованных статей' },
     ],
     bio: [
-      'Азиза Раджабова — адвокат в Нью-Йорке, работающая с клиентами на английском, русском и узбекском языках. Она родилась в Джизаке, изучала международное право в Университете мировой экономики и дипломатии в Ташкенте и прошла юридическую практику в консульском управлении Министерства иностранных дел Узбекистана.',
-      'Она получила степень LL.M. в Penn State Law по стипендии, а в июле 2025 года с первой попытки сдала адвокатский экзамен Нью-Йорка (UBE), а также MPRE и New York Law Examination, и допущена к адвокатской практике в штате Нью-Йорк. В 2023 году она пришла в юридическую фирму на Манхэттене в качестве помощника юриста (law clerk) и работала над делами в области иммиграции, гражданских прав, недвижимости и корпоративного права, а после допуска к практике в 2026 году работает там адвокатом. Заявки, отправленные через этот сайт, рассматривает фирма, а соглашение об оказании услуг заключается с фирмой в письменной форме.',
+      'Азиза Раджабова — адвокат в Нью-Йорке, владеющая английским, русским и узбекским языками. Она родилась в Джизаке, изучала международное право в Университете мировой экономики и дипломатии в Ташкенте и прошла юридическую практику в консульском управлении Министерства иностранных дел Узбекистана.',
+      'Она получила степень LL.M. в Penn State Law по стипендии, а в июле 2025 года с первой попытки сдала адвокатский экзамен Нью-Йорка (UBE), а также MPRE и New York Law Examination, и допущена к адвокатской практике в штате Нью-Йорк. В 2023 году она пришла в юридическую фирму на Манхэттене в качестве помощника юриста (law clerk) и работала над делами в области иммиграции, гражданских прав, недвижимости и корпоративного права, а после допуска к практике в 2026 году работает там адвокатом.',
       'Её исследования об искусственном интеллекте, конфиденциальности и защите данных опубликованы в пяти журналах.',
     ],
     quote: 'Право — это не только законы. Это доверие.',
@@ -83,7 +83,7 @@ export const profile: Record<Lang, Profile> = {
     pubTitle: 'Публикации',
     pubLead: 'Избранные статьи об искусственном интеллекте, конфиденциальности и защите данных.',
     read: 'Читать статью',
-    langLine: 'Консультации на английском, русском и узбекском',
+    langLine: 'English · Русский · Oʻzbekcha',
   },
   uz: {
     creds: [
@@ -93,8 +93,8 @@ export const profile: Record<Lang, Profile> = {
       { value: '5', label: 'Chop etilgan maqola' },
     ],
     bio: [
-      'Aziza Rajabova Nyu-Yorkda faoliyat yurituvchi advokat boʻlib, mijozlar bilan ingliz, rus va oʻzbek tillarida ishlaydi. U Jizzaxda tugʻilgan, Toshkentdagi Jahon iqtisodiyoti va diplomatiya universitetida xalqaro huquqni oʻrgangan hamda Oʻzbekiston Tashqi ishlar vazirligining konsullik boshqarmasida yuridik amaliyot oʻtagan.',
-      'U Penn State Law’da grant asosida LL.M. darajasini olgan va 2025-yil iyul oyida Nyu-York advokatlik imtihonini (UBE) birinchi urinishdayoq topshirgan, shuningdek MPRE va New York Law Examination imtihonlarini ham topshirgan va Nyu-York shtatida advokatlik faoliyatiga ruxsat olgan. U 2023-yilda Manhettendagi yuridik firmaga yuridik yordamchi (law clerk) sifatida kelib, immigratsiya, fuqarolik huquqlari, koʻchmas mulk va korporativ masalalar ustida ishlagan, 2026-yilda advokatlik faoliyatiga ruxsat olgach esa u yerda advokat sifatida ishlaydi. Ushbu sayt orqali yuborilgan murojaatlarni firma koʻrib chiqadi, xizmat koʻrsatish boʻyicha kelishuv esa firma bilan yozma ravishda tuziladi.',
+      'Aziza Rajabova Nyu-Yorkda faoliyat yurituvchi advokat boʻlib, ingliz, rus va oʻzbek tillarida soʻzlashadi. U Jizzaxda tugʻilgan, Toshkentdagi Jahon iqtisodiyoti va diplomatiya universitetida xalqaro huquqni oʻrgangan hamda Oʻzbekiston Tashqi ishlar vazirligining konsullik boshqarmasida yuridik amaliyot oʻtagan.',
+      'U Penn State Law’da grant asosida LL.M. darajasini olgan va 2025-yil iyul oyida Nyu-York advokatlik imtihonini (UBE) birinchi urinishdayoq topshirgan, shuningdek MPRE va New York Law Examination imtihonlarini ham topshirgan va Nyu-York shtatida advokatlik faoliyatiga ruxsat olgan. U 2023-yilda Manhettendagi yuridik firmaga yuridik yordamchi (law clerk) sifatida kelib, immigratsiya, fuqarolik huquqlari, koʻchmas mulk va korporativ masalalar ustida ishlagan, 2026-yilda advokatlik faoliyatiga ruxsat olgach esa u yerda advokat sifatida ishlaydi.',
       'Uning sunʼiy intellekt, maxfiylik va maʼlumotlar himoyasi boʻyicha tadqiqotlari beshta jurnalda chop etilgan.',
     ],
     quote: 'Huquq faqat qonun emas. Bu ishonchdir.',
@@ -112,6 +112,6 @@ export const profile: Record<Lang, Profile> = {
     pubTitle: 'Nashrlar',
     pubLead: 'Sunʼiy intellekt, maxfiylik va maʼlumotlar himoyasi boʻyicha tanlangan maqolalar.',
     read: 'Maqolani oʻqish',
-    langLine: 'Ingliz, rus va oʻzbek tillarida maslahat',
+    langLine: 'English · Русский · Oʻzbekcha',
   },
 };
