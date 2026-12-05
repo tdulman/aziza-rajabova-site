@@ -6,6 +6,8 @@ const alternates = Astro.props.alternates ?? paths;
 const t = ui[lang];
 const pageTitle = title ?? t.metaTitle;
 const pageDescription = description ?? t.metaDescription;
+// Taslak dönemi: Aziza metinleri onaylayana kadar arama motorlarına kapalı.
+const NOINDEX = true;
 const site = Astro.site ?? new URL('https://example.com');
 ---
 <!DOCTYPE html>
@@ -14,6 +16,7 @@ const site = Astro.site ?? new URL('https://example.com');
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{pageTitle}</title>
+  {NOINDEX && <meta name="robots" content="noindex, nofollow" />}
   <meta name="description" content={pageDescription} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="canonical" href={new URL(alternates[lang], site)} />
