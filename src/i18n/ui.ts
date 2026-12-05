@@ -46,11 +46,11 @@ type Copy = {
 export const ui: Record<Lang, Copy> = {
   en: {
     htmlLang: 'en',
-    metaTitle: 'Aziza Rajabova · International Lawyer, New York · English, Russian, Uzbek',
+    metaTitle: 'Aziza Rajabova · Attorney, New York · English, Russian, Uzbek',
     metaDescription:
       'Aziza Rajabova advises individuals and families on U.S. immigration and New York family law, in English, Russian and Uzbek.',
     nav: { areas: 'Practice areas', about: 'About', how: 'Publications', faq: 'Questions', contact: 'Contact' },
-    role: 'International Lawyer · New York',
+    role: 'Attorney · New York',
     heroTitle: 'U.S. immigration and New York family law, explained in your language.',
     heroLead:
       'Aziza Rajabova advises individuals and families from the first question to the final filing, with clear explanations and careful preparation at every step.',
@@ -117,11 +117,11 @@ export const ui: Record<Lang, Copy> = {
 
   ru: {
     htmlLang: 'ru',
-    metaTitle: 'Азиза Раджабова · Международный юрист, Нью-Йорк · русский, английский, узбекский',
+    metaTitle: 'Азиза Раджабова · Адвокат, Нью-Йорк · русский, английский, узбекский',
     metaDescription:
       'Азиза Раджабова консультирует частных лиц и семьи по иммиграционному праву США и семейному праву Нью-Йорка на русском, английском и узбекском языках.',
     nav: { areas: 'Услуги', about: 'Об Азизе', how: 'Публикации', faq: 'Вопросы', contact: 'Связаться' },
-    role: 'Международный юрист · Нью-Йорк',
+    role: 'Адвокат · Нью-Йорк',
     heroTitle: 'Иммиграционное право США и семейное право Нью-Йорка на понятном вам языке.',
     heroLead:
       'Азиза Раджабова сопровождает частных лиц и семьи от первого вопроса до подачи документов, с ясными объяснениями и тщательной подготовкой на каждом этапе.',
@@ -188,11 +188,11 @@ export const ui: Record<Lang, Copy> = {
 
   uz: {
     htmlLang: 'uz-Latn',
-    metaTitle: 'Aziza Rajabova · Xalqaro huquqshunos, Nyu-York · oʻzbek, rus, ingliz tillarida',
+    metaTitle: 'Aziza Rajabova · Advokat, Nyu-York · oʻzbek, rus, ingliz tillarida',
     metaDescription:
       'Aziza Rajabova jismoniy shaxslar va oilalarga AQSH immigratsiya huquqi va Nyu-York oila huquqi boʻyicha oʻzbek, rus va ingliz tillarida maslahat beradi.',
     nav: { areas: 'Xizmatlar', about: 'Aziza haqida', how: 'Nashrlar', faq: 'Savollar', contact: 'Bogʻlanish' },
-    role: 'Xalqaro huquqshunos · Nyu-York',
+    role: 'Advokat · Nyu-York',
     heroTitle: 'AQSH immigratsiya huquqi va Nyu-York oila huquqi, oʻz tilingizda.',
     heroLead:
       'Aziza Rajabova jismoniy shaxslar va oilalarga birinchi savoldan hujjat topshirishgacha hamroh boʻladi, har bir bosqichda aniq tushuntirish va puxta tayyorgarlik bilan.',
