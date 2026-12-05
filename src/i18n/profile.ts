@@ -43,7 +43,7 @@ export const profile: Record<Lang, Profile> = {
     quoteSource: 'Interview with UzA, April 2026',
     timelineTitle: 'Experience and education',
     timeline: [
-      { years: '2026 – present', title: 'Attorney, law firm in Manhattan', place: 'Immigration and family matters' },
+      { years: '2026 – present', title: 'Attorney, law firm in Manhattan', place: 'Immigration matters' },
       { years: '2023 – 2026', title: 'Law clerk, law firm in Manhattan', place: 'Immigration, civil rights, real estate and corporate matters' },
       { years: '2022 – 2023', title: 'LL.M., Penn State Law', place: 'Pennsylvania, USA' },
       { years: '2021 – 2022', title: 'Legal intern, consular department', place: 'Ministry of Foreign Affairs of Uzbekistan' },
@@ -72,7 +72,7 @@ export const profile: Record<Lang, Profile> = {
     quoteSource: 'Интервью UzA, апрель 2026',
     timelineTitle: 'Опыт и образование',
     timeline: [
-      { years: '2026 – наст. время', title: 'Адвокат, юридическая фирма на Манхэттене', place: 'Иммиграционные и семейные дела' },
+      { years: '2026 – наст. время', title: 'Адвокат, юридическая фирма на Манхэттене', place: 'Иммиграционные дела' },
       { years: '2023 – 2026', title: 'Помощник юриста (law clerk), юридическая фирма на Манхэттене', place: 'Иммиграция, гражданские права, недвижимость, корпоративные вопросы' },
       { years: '2022 – 2023', title: 'LL.M., Penn State Law', place: 'Пенсильвания, США' },
       { years: '2021 – 2022', title: 'Юридическая практика, консульское управление', place: 'Министерство иностранных дел Узбекистана' },
@@ -101,7 +101,7 @@ export const profile: Record<Lang, Profile> = {
     quoteSource: 'UzA bilan suhbat, 2026-yil aprel',
     timelineTitle: 'Tajriba va taʼlim',
     timeline: [
-      { years: '2026 – hozirgacha', title: 'Advokat, Manhettendagi yuridik firma', place: 'Immigratsiya va oilaviy masalalar' },
+      { years: '2026 – hozirgacha', title: 'Advokat, Manhettendagi yuridik firma', place: 'Immigratsiya masalalari' },
       { years: '2023 – 2026', title: 'Yuridik yordamchi (law clerk), Manhettendagi yuridik firma', place: 'Immigratsiya, fuqarolik huquqlari, koʻchmas mulk va korporativ masalalar' },
       { years: '2022 – 2023', title: 'LL.M., Penn State Law', place: 'Pensilvaniya, AQSH' },
       { years: '2021 – 2022', title: 'Yuridik amaliyotchi, konsullik boshqarmasi', place: 'Oʻzbekiston Tashqi ishlar vazirligi' },
