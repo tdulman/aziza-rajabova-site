@@ -1,35 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
-import { ui, paths, languages, type Lang } from '../i18n/ui';
+import Header from './Header.astro';
+import Footer from './Footer.astro';
+import { ui, paths, languages, servicePath, type Lang } from '../i18n/ui';
+import { services } from '../i18n/services';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = ui[lang];
-const year = new Date().getFullYear();
 ---
 <Base lang={lang}>
-  <div class="draft">Önizleme · Metinler ve bilgiler taslaktır, Aziza onaylayana kadar yayına girmez.</div>
-
-  <header class="top">
-    <div class="wrap bar">
-      <a class="brand" href={paths[lang]}>
-        <span class="mono" aria-hidden="true">AR</span>
-        <span><strong>Aziza Rajabova</strong><small>{t.role}</small></span>
-      </a>
-      <nav class="nav" aria-label="Main">
-        <a href="#areas">{t.nav.areas}</a>
-        <a href="#about">{t.nav.about}</a>
-        <a href="#faq">{t.nav.faq}</a>
-        <a href="#contact">{t.nav.contact}</a>
-      </nav>
-      <div class="langs" role="group" aria-label="Language">
-        {(Object.keys(languages) as Lang[]).map((l) => (
-          <a href={paths[l]} hreflang={ui[l].htmlLang} lang={ui[l].htmlLang} aria-current={l === lang ? 'page' : undefined}>
-            {l.toUpperCase()}
-          </a>
-        ))}
-      </div>
-    </div>
-  </header>
+  <Header lang={lang} />
 
   <main>
     <section class="hero">
@@ -94,10 +74,11 @@ const year = new Date().getFullYear();
         <h2>{t.areasTitle}</h2>
         <p class="lead">{t.areasLead}</p>
         <ul class="areas">
-          {t.areas.map((a) => (
+          {t.areas.map((a, i) => (
             <li>
-              <h3>{a.title}</h3>
+              <h3><a href={servicePath(lang, services[i].slug)}>{a.title}</a></h3>
               <p>{a.body}</p>
+              <span class="go" aria-hidden="true">→</span>
             </li>
           ))}
         </ul>
@@ -176,13 +157,7 @@ const year = new Date().getFullYear();
     </section>
   </main>
 
-  <footer class="foot">
-    <div class="wrap">
-      <p class="adv">{t.footer.advertising}</p>
-      <p>{t.footer.disclaimer}</p>
-      <p>© {year} Aziza Rajabova. {t.footer.rights}</p>
-    </div>
-  </footer>
+  <Footer lang={lang} />
 
   <script>
     {
@@ -198,20 +173,6 @@ const year = new Date().getFullYear();
 </Base>
 
 <style>
-  .draft { background: #f4d35e; color: #2a2200; font: 500 13px/1.4 var(--sans); text-align: center; padding: 7px 16px; }
-  .top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
-  .bar { display: flex; align-items: center; gap: 24px; min-height: 68px; flex-wrap: wrap; padding-block: 8px; }
-  .brand { display: flex; gap: 12px; align-items: center; text-decoration: none; margin-right: auto; }
-  .brand strong { display: block; font: 600 18px/1.2 var(--serif); }
-  .brand small { display: block; font-size: 13px; color: var(--muted); }
-  .mono { width: 40px; height: 40px; border-radius: 10px; background: var(--deep); color: var(--on-deep); display: grid; place-items: center; font: 600 16px var(--serif); flex: none; }
-  .nav { display: flex; gap: 22px; }
-  .nav a { text-decoration: none; font-size: 15px; color: var(--muted); padding: 10px 0; }
-  .nav a:hover { color: var(--ink); }
-  .langs { display: flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
-  .langs a { min-width: 44px; min-height: 36px; display: grid; place-items: center; font: 600 13px var(--sans); text-decoration: none; border-radius: 999px; color: var(--muted); }
-  .langs a[aria-current='page'] { background: var(--deep); color: var(--on-deep); }
-  @media (max-width: 860px) { .nav { display: none; } }
 
   .hero { padding: clamp(40px, 7vw, 96px) 0 clamp(56px, 8vw, 104px); }
   .hero-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
@@ -241,7 +202,11 @@ const year = new Date().getFullYear();
 
   #areas .lead { margin-top: 14px; }
   .areas { list-style: none; padding: 0; margin: 40px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-  .areas li { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 28px; }
+  .areas li { position: relative; background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 28px 56px 28px 28px; transition: border-color .2s; }
+  .areas li:hover { border-color: var(--accent); }
+  .areas h3 a { text-decoration: none; }
+  .areas h3 a::after { content: ''; position: absolute; inset: 0; border-radius: 18px; }
+  .go { position: absolute; right: 24px; top: 28px; color: var(--accent); font-size: 22px; }
   .areas h3 { margin-bottom: 8px; }
   .areas p { color: var(--muted); }
   .more { margin-top: 28px; color: var(--muted); }
@@ -282,9 +247,6 @@ const year = new Date().getFullYear();
   .form button { justify-self: start; }
   .status { background: #fff4c2; color: #3b3000; border-radius: 12px; padding: 12px 16px; font-size: 15px; }
 
-  .foot { background: var(--deep); color: #c4ced8; padding: 40px 0 48px; font-size: 14px; }
-  .foot .wrap { display: grid; gap: 8px; }
-  .adv { color: var(--on-deep); font-weight: 600; }
 
   @media (max-width: 860px) {
     .hero-grid, .about { grid-template-columns: minmax(0, 1fr); }
@@ -295,8 +257,7 @@ const year = new Date().getFullYear();
     body { font-size: 16px; }
     .lead { font-size: 17px; }
     .areas, .form .row { grid-template-columns: minmax(0, 1fr); }
-    .brand small { display: none; }
-    .portrait { max-width: 300px; }
+      .portrait { max-width: 300px; }
     .bubble { font-size: 14px; padding: 8px 12px; }
     .b2 { right: 0; } .b3 { left: 0; }
   }

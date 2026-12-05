@@ -5,6 +5,7 @@
 export const languages = { en: 'English', ru: 'Русский', uz: 'Oʻzbekcha' } as const;
 export type Lang = keyof typeof languages;
 export const paths: Record<Lang, string> = { en: '/', ru: '/ru/', uz: '/uz/' };
+export const servicePath = (lang: Lang, slug: string) => `${paths[lang]}services/${slug}/`;
 
 type Copy = {
   htmlLang: string;
@@ -39,6 +40,7 @@ type Copy = {
     topics: string[]; message: string; messageHint: string; consent: string; submit: string; sent: string;
   };
   footer: { advertising: string; disclaimer: string; rights: string };
+  svc: { who: string; how: string; prepare: string; questions: string; ctaTitle: string; ctaBody: string; back: string; note: string; others: string };
 };
 
 export const ui: Record<Lang, Copy> = {
@@ -105,6 +107,7 @@ export const ui: Record<Lang, Copy> = {
       consent: 'I understand that sending this form does not create an attorney-client relationship.',
       submit: 'Send request', sent: 'Preview only: this form is not connected yet, so nothing was sent.',
     },
+    svc: { who: 'Who this is for', how: 'How it usually works', prepare: 'Helpful to have for a first conversation', questions: 'Questions people ask', ctaTitle: 'Talk it through in your language', ctaBody: 'Send a short, general note. We will reply to arrange a first conversation.', back: 'All practice areas', note: 'This page is general information, not legal advice. Every case is different.', others: 'Other practice areas' },
     footer: {
       advertising: 'Attorney Advertising',
       disclaimer: 'Information on this site is general and is not legal advice. Prior results do not guarantee a similar outcome.',
@@ -175,6 +178,7 @@ export const ui: Record<Lang, Copy> = {
       consent: 'Я понимаю, что отправка формы не создаёт отношений адвоката и клиента.',
       submit: 'Отправить', sent: 'Это только превью: форма ещё не подключена, ничего не отправлено.',
     },
+    svc: { who: 'Кому это подходит', how: 'Как это обычно проходит', prepare: 'Что полезно подготовить к первой беседе', questions: 'Частые вопросы', ctaTitle: 'Обсудите это на своём языке', ctaBody: 'Отправьте короткое общее сообщение. Мы ответим, чтобы договориться о первой беседе.', back: 'Все услуги', note: 'Эта страница содержит общую информацию и не является юридической консультацией. Каждый случай индивидуален.', others: 'Другие услуги' },
     footer: {
       advertising: 'Attorney Advertising (реклама адвокатских услуг)',
       disclaimer: 'Информация на сайте носит общий характер и не является юридической консультацией. Прошлые результаты не гарантируют аналогичного исхода.',
@@ -245,6 +249,7 @@ export const ui: Record<Lang, Copy> = {
       consent: 'Ushbu shaklni yuborish advokat va mijoz munosabatlarini yuzaga keltirmasligini tushunaman.',
       submit: 'Yuborish', sent: 'Bu faqat koʻrinish: shakl hali ulanmagan, hech narsa yuborilmadi.',
     },
+    svc: { who: 'Bu kimlar uchun', how: 'Odatda qanday kechadi', prepare: 'Birinchi suhbatga tayyorlab qoʻyish foydali', questions: 'Koʻp beriladigan savollar', ctaTitle: 'Oʻz tilingizda muhokama qiling', ctaBody: 'Qisqa, umumiy xabar yuboring. Birinchi suhbatni kelishib olish uchun javob beramiz.', back: 'Barcha xizmatlar', note: 'Ushbu sahifa umumiy maʼlumot boʻlib, huquqiy maslahat emas. Har bir holat oʻziga xos.', others: 'Boshqa xizmatlar' },
     footer: {
       advertising: 'Attorney Advertising (advokatlik xizmatlari reklamasi)',
       disclaimer: 'Saytdagi maʼlumotlar umumiy xarakterga ega va huquqiy maslahat hisoblanmaydi. Oldingi natijalar shunga oʻxshash natijani kafolatlamaydi.',

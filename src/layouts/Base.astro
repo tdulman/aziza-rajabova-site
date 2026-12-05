@@ -1,8 +1,11 @@
 ---
 import { ui, paths, languages, type Lang } from '../i18n/ui';
-interface Props { lang: Lang }
-const { lang } = Astro.props;
+interface Props { lang: Lang; title?: string; description?: string; alternates?: Record<Lang, string> }
+const { lang, title, description } = Astro.props;
+const alternates = Astro.props.alternates ?? paths;
 const t = ui[lang];
+const pageTitle = title ?? t.metaTitle;
+const pageDescription = description ?? t.metaDescription;
 const site = Astro.site ?? new URL('https://example.com');
 ---
 <!DOCTYPE html>
@@ -10,16 +13,16 @@ const site = Astro.site ?? new URL('https://example.com');
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{t.metaTitle}</title>
-  <meta name="description" content={t.metaDescription} />
+  <title>{pageTitle}</title>
+  <meta name="description" content={pageDescription} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  <link rel="canonical" href={new URL(paths[lang], site)} />
+  <link rel="canonical" href={new URL(alternates[lang], site)} />
   {Object.keys(languages).map((l) => (
-    <link rel="alternate" hreflang={ui[l as Lang].htmlLang} href={new URL(paths[l as Lang], site)} />
+    <link rel="alternate" hreflang={ui[l as Lang].htmlLang} href={new URL(alternates[l as Lang], site)} />
   ))}
-  <link rel="alternate" hreflang="x-default" href={new URL('/', site)} />
-  <meta property="og:title" content={t.metaTitle} />
-  <meta property="og:description" content={t.metaDescription} />
+  <link rel="alternate" hreflang="x-default" href={new URL(alternates.en, site)} />
+  <meta property="og:title" content={pageTitle} />
+  <meta property="og:description" content={pageDescription} />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

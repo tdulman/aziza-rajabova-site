@@ -1,0 +1,106 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from './Header.astro';
+import Footer from './Footer.astro';
+import { ui, paths, languages, servicePath, type Lang } from '../i18n/ui';
+import { services, type Service } from '../i18n/services';
+interface Props { lang: Lang; service: Service }
+const { lang, service } = Astro.props;
+const t = ui[lang];
+const s = service[lang];
+const alternates = Object.fromEntries((Object.keys(languages) as Lang[]).map((l) => [l, servicePath(l, service.slug)])) as Record<Lang, string>;
+const others = services.filter((x) => x.slug !== service.slug);
+---
+<Base lang={lang} title={`${s.title} · Aziza Rajabova`} description={s.metaDescription} alternates={alternates}>
+  <Header lang={lang} alternates={alternates} />
+  <main>
+    <section class="intro">
+      <div class="wrap narrow">
+        <a class="back" href={`${paths[lang]}#areas`}>← {t.svc.back}</a>
+        <h1>{s.title}</h1>
+        <p class="lead">{s.intro}</p>
+        <a class="btn btn-primary" href={`${paths[lang]}#contact`}>{t.heroCta}</a>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap narrow">
+        <h2>{t.svc.who}</h2>
+        <ul class="ticks">{s.who.map((w) => <li>{w}</li>)}</ul>
+      </div>
+    </section>
+
+    <section class="band tint">
+      <div class="wrap narrow">
+        <h2>{t.svc.how}</h2>
+        <ol class="timeline">
+          {s.steps.map((st) => (<li><h3>{st.title}</h3><p>{st.body}</p></li>))}
+        </ol>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap narrow">
+        <h2>{t.svc.prepare}</h2>
+        <ul class="ticks">{s.prepare.map((w) => <li>{w}</li>)}</ul>
+        <h2 class="gap">{t.svc.questions}</h2>
+        <div class="faq">
+          {s.faq.map((f) => (<details><summary>{f.q}</summary><p>{f.a}</p></details>))}
+        </div>
+        <p class="note">{t.svc.note}</p>
+      </div>
+    </section>
+
+    <section class="band cta">
+      <div class="wrap narrow">
+        <h2>{t.svc.ctaTitle}</h2>
+        <p>{t.svc.ctaBody}</p>
+        <a class="btn btn-primary" href={`${paths[lang]}#contact`}>{t.heroCta}</a>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <h2>{t.svc.others}</h2>
+        <ul class="others">
+          {others.map((o) => (<li><a href={servicePath(lang, o.slug)}>{o[lang].title} <span aria-hidden="true">→</span></a></li>))}
+        </ul>
+      </div>
+    </section>
+  </main>
+  <Footer lang={lang} />
+</Base>
+
+<style>
+  .narrow { max-width: 800px; }
+  .intro { padding: clamp(40px, 6vw, 88px) 0 clamp(40px, 5vw, 64px); border-bottom: 1px solid var(--line); }
+  .back { display: inline-block; color: var(--muted); text-decoration: none; font-size: 15px; margin-bottom: 20px; padding: 8px 0; }
+  .back:hover { color: var(--accent); }
+  .intro .lead { margin: 20px 0 32px; }
+  .band h2 { margin-bottom: 24px; }
+  .gap { margin-top: 56px; }
+  .ticks { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+  .ticks li { position: relative; padding-left: 36px; }
+  .ticks li::before { content: ''; position: absolute; left: 0; top: 4px; width: 20px; height: 20px; border-radius: 50%; background: var(--accent-soft); box-shadow: inset 0 0 0 6px var(--accent-soft), inset 0 0 0 20px var(--accent); }
+  .tint { background: var(--accent-soft); }
+  .timeline { list-style: none; padding: 0; margin: 0; counter-reset: s; display: grid; gap: 28px; }
+  .timeline li { counter-increment: s; position: relative; padding-left: 64px; }
+  .timeline li::before { content: counter(s); position: absolute; left: 0; top: -4px; width: 44px; height: 44px; border-radius: 50%; background: var(--accent); color: light-dark(#fff, #062322); display: grid; place-items: center; font: 600 18px var(--serif); }
+  .timeline h3 { margin-bottom: 6px; }
+  .timeline p { color: var(--muted); }
+  .faq { border-top: 1px solid var(--line); }
+  .faq details { border-bottom: 1px solid var(--line); }
+  .faq summary { cursor: pointer; padding: 20px 36px 20px 0; font: 600 19px/1.35 var(--serif); list-style: none; position: relative; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: '+'; position: absolute; right: 4px; top: 16px; font: 400 26px var(--sans); color: var(--accent); }
+  .faq details[open] summary::after { content: '−'; }
+  .faq details p { padding: 0 0 22px; color: var(--muted); }
+  .note { margin-top: 28px; font-size: 14px; color: var(--muted); }
+  .cta { background: var(--deep); color: var(--on-deep); }
+  .cta p { color: #c4ced8; margin-bottom: 28px; max-width: 60ch; }
+  .others { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .others a { display: flex; justify-content: space-between; gap: 12px; align-items: center; min-height: 64px; padding: 18px 22px; border: 1px solid var(--line); border-radius: 16px; background: var(--paper); text-decoration: none; font: 600 18px/1.3 var(--serif); }
+  .others a:hover { border-color: var(--accent); }
+  .others span { color: var(--accent); }
+  @media (max-width: 860px) { .others { grid-template-columns: minmax(0, 1fr); } }
+</style>

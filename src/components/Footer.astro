@@ -1,0 +1,18 @@
+---
+import { ui, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const t = ui[Astro.props.lang];
+const year = new Date().getFullYear();
+---
+<footer class="foot">
+  <div class="wrap">
+    <p class="adv">{t.footer.advertising}</p>
+    <p>{t.footer.disclaimer}</p>
+    <p>© {year} Aziza Rajabova. {t.footer.rights}</p>
+  </div>
+</footer>
+<style>
+  .foot { background: var(--deep); color: #c4ced8; padding: 40px 0 48px; font-size: 14px; }
+  .foot .wrap { display: grid; gap: 8px; }
+  .adv { color: var(--on-deep); font-weight: 600; }
+</style>
