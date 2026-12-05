@@ -23,29 +23,12 @@ const t = ui[lang];
             <a class="btn btn-ghost" href="#areas">{t.heroSecondary}</a>
           </div>
         </div>
-        <figure class="portrait" aria-label="Aziza Rajabova">
+        <figure class="portrait">
           <div class="arch">
-            <svg viewBox="0 0 300 380" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-              <defs>
-                <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#2a5878" />
-                  <stop offset="1" stop-color="#16324a" />
-                </linearGradient>
-                <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0" stop-color="#e9e4da" />
-                  <stop offset="1" stop-color="#c9c2b4" />
-                </linearGradient>
-                <pattern id="ikat" width="28" height="28" patternUnits="userSpaceOnUse">
-                  <path d="M14 2 L26 14 L14 26 L2 14 Z" fill="none" stroke="#4cc7c0" stroke-opacity=".18" stroke-width="1.5" />
-                </pattern>
-              </defs>
-              <rect width="300" height="380" fill="url(#sky)" />
-              <rect width="300" height="380" fill="url(#ikat)" />
-              <circle cx="150" cy="150" r="58" fill="url(#body)" />
-              <path d="M40 380 C48 280 96 238 150 238 C204 238 252 280 260 380 Z" fill="url(#body)" />
-              <path d="M150 238 C204 238 252 280 260 380 L210 380 C206 310 182 262 150 250 Z" fill="#000" opacity=".08" />
-            </svg>
-            <figcaption>{t.portraitNote}</figcaption>
+            <picture>
+              <source type="image/webp" srcset="/images/aziza-portrait-480.webp 480w, /images/aziza-portrait-800.webp 800w" sizes="(max-width: 600px) 300px, 420px" />
+              <img src="/images/aziza-portrait-800.jpg" srcset="/images/aziza-portrait-480.jpg 480w, /images/aziza-portrait-800.jpg 800w" sizes="(max-width: 600px) 300px, 420px" width="800" height="1014" alt="Aziza Rajabova" fetchpriority="high" decoding="async" />
+            </picture>
           </div>
           <span class="bubble b1" lang="en">{t.greetings[0]}</span>
           <span class="bubble b2" lang="ru">{t.greetings[1]}</span>
@@ -103,6 +86,10 @@ const t = ui[lang];
 
     <section class="band" id="about">
       <div class="wrap about">
+        <picture class="about-photo">
+          <source type="image/webp" srcset="/images/aziza-about-480.webp 480w, /images/aziza-about-800.webp 800w" sizes="(max-width: 860px) 90vw, 360px" />
+          <img src="/images/aziza-about-800.jpg" srcset="/images/aziza-about-480.jpg 480w, /images/aziza-about-800.jpg 800w" sizes="(max-width: 860px) 90vw, 360px" width="800" height="1000" alt="Aziza Rajabova" loading="lazy" decoding="async" />
+        </picture>
         <div>
           <h2>{t.aboutTitle}</h2>
           {t.aboutBody.map((p) => <p class="body">{p}</p>)}
@@ -183,8 +170,7 @@ const t = ui[lang];
 
   .portrait { position: relative; margin: 0; padding: 28px 28px 0; }
   .arch { position: relative; aspect-ratio: 300 / 380; border-radius: 999px 999px 18px 18px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(10, 30, 50, .55); }
-  .arch svg { width: 100%; height: 100%; display: block; }
-  .arch figcaption { position: absolute; left: 0; right: 0; bottom: 14px; text-align: center; font-size: 13px; color: #3c4650; }
+  .arch img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center top; }
   .bubble { position: absolute; background: var(--paper); color: var(--ink); border: 1px solid var(--line); padding: 10px 16px; border-radius: 16px; font: 500 16px var(--serif); box-shadow: 0 12px 28px -14px rgba(10, 30, 50, .4); white-space: nowrap; animation: rise .7s ease-out both; }
   .bubble::after { content: ''; position: absolute; width: 12px; height: 12px; background: inherit; border: inherit; border-top: 0; border-left: 0; transform: rotate(45deg); }
   .b1 { top: 12%; left: -2%; animation-delay: .1s; } .b1::after { bottom: -7px; right: 22px; }
@@ -218,7 +204,8 @@ const t = ui[lang];
   .steps h3 { margin-bottom: 8px; }
   .steps p { color: var(--muted); }
 
-  .about { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 80px); align-items: start; }
+  .about { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 80px); align-items: start; }
+  .about-photo img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 24px 48px -28px rgba(10, 30, 50, .5); }
   .about .body { margin-top: 18px; max-width: 62ch; }
   .facts { margin: 0; background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 8px 26px; }
   .facts div { display: flex; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
@@ -250,6 +237,7 @@ const t = ui[lang];
 
   @media (max-width: 860px) {
     .hero-grid, .about { grid-template-columns: minmax(0, 1fr); }
+    .about-photo { max-width: 360px; }
     .portrait { max-width: 380px; width: 100%; justify-self: center; }
     .lang-cards, .steps { grid-template-columns: minmax(0, 1fr); }
   }
