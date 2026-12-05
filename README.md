@@ -8,4 +8,4 @@ Astro ile üç dilli (EN / RU / UZ) statik site.
 - Adresler: `/` (English), `/ru/`, `/uz/`
 
 Komutlar: `npm install`, `npm run dev`, `npm run build` (çıktı `dist/`).
-Planlanan hosting: Cloudflare Pages (ücretsiz), alan adı GoDaddy'de kalır, DNS yönlendirilir.
+Hosting: Cloudflare Pages (aziza-rajabova-site.pages.dev). Build: `npm run build`, çıktı: `dist`. Alan adı GoDaddy'de, DNS Cloudflare'e yönlendirilecek.
