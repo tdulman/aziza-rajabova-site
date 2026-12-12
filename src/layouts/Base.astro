@@ -5,7 +5,7 @@ import '@fontsource/playfair-display/600.css';
 import '@fontsource-variable/inter/wght.css';
 import { ui, paths, languages, LINKEDIN, FIRM, PHONE, type Lang } from '../i18n/ui';
 import { profile } from '../i18n/profile';
-interface Props { lang: Lang; title?: string; description?: string; alternates?: Record<Lang, string> }
+interface Props { lang: Lang; title?: string; description?: string; alternates?: Record<Lang, string>; extraLd?: object[] }
 const { lang, title, description } = Astro.props;
 const alternates = Astro.props.alternates ?? paths;
 const t = ui[lang];
@@ -41,6 +41,7 @@ const ld = {
         address: { '@type': 'PostalAddress', streetAddress: '810 Seventh Avenue', addressLocality: 'New York', addressRegion: 'NY', postalCode: '10019', addressCountry: 'US' },
       },
     },
+    ...(Astro.props.extraLd ?? []),
   ],
 };
 ---

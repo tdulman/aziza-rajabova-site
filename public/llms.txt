@@ -1,0 +1,29 @@
+# Aziza Rajabova
+
+> Personal profile website of Aziza Rajabova, an attorney admitted to practice in the State of New York. The site is available in English, Russian and Uzbek. Attorney Advertising. Everything on this site is general educational information and is not legal advice; reading it does not create an attorney-client relationship.
+
+## About
+
+- Name: Aziza Rajabova (Russian: Азиза Раджабова)
+- Admission: State of New York
+- Works at: Ballon Stoll P.C., 810 Seventh Avenue, New York, NY 10019
+- Education: LL.M., Penn State Law (2022–2023); LL.B., University of World Economy and Diplomacy, Tashkent (2018–2022)
+- Languages: English, Russian, Uzbek
+- Writing: published articles on data privacy law and artificial intelligence
+- Contact: contact@azizarajabova.com, (818) 298-6697
+- LinkedIn: https://www.linkedin.com/in/azizarajabova/
+
+## Pages
+
+- [Profile (English)](https://azizarajabova.com/): biography, education, publications and contact details
+- [Профиль (Русский)](https://azizarajabova.com/ru/): the same profile in Russian
+- [Profil (Oʻzbekcha)](https://azizarajabova.com/uz/): the same profile in Uzbek
+
+## Guides (general information, not legal advice)
+
+- [Family immigration](https://azizarajabova.com/guides/family-immigration/): how family-based U.S. immigration generally works
+- [Work & talent visas](https://azizarajabova.com/guides/work-and-talent-visas/): an overview of U.S. work and talent visa categories
+- [Семейная иммиграция](https://azizarajabova.com/ru/guides/family-immigration/)
+- [Рабочие и талант-визы](https://azizarajabova.com/ru/guides/work-and-talent-visas/)
+- [Oilaviy immigratsiya](https://azizarajabova.com/uz/guides/family-immigration/)
+- [Ish va isteʼdod vizalari](https://azizarajabova.com/uz/guides/work-and-talent-visas/)

@@ -10,8 +10,28 @@ const t = ui[lang];
 const s = service[lang];
 const alternates = Object.fromEntries((Object.keys(languages) as Lang[]).map((l) => [l, servicePath(l, service.slug)])) as Record<Lang, string>;
 const others = services.filter((x) => x.slug !== service.slug);
+const site = Astro.site ?? new URL('https://example.com');
+const pageUrl = new URL(servicePath(lang, service.slug), site).href;
+const extraLd = [
+  {
+    '@type': 'Article',
+    '@id': `${pageUrl}#article`,
+    headline: s.title,
+    description: s.metaDescription,
+    inLanguage: t.htmlLang,
+    url: pageUrl,
+    author: { '@id': new URL('/#aziza', site).href },
+    genre: 'General legal information (not legal advice)',
+  },
+  {
+    '@type': 'FAQPage',
+    '@id': `${pageUrl}#faq`,
+    inLanguage: t.htmlLang,
+    mainEntity: s.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  },
+];
 ---
-<Base lang={lang} title={`${s.title} · ${t.name}`} description={s.metaDescription} alternates={alternates}>
+<Base lang={lang} title={`${s.title} · ${t.name}`} description={s.metaDescription} alternates={alternates} extraLd={extraLd}>
   <Header lang={lang} alternates={alternates} />
   <main>
     <section class="intro">
