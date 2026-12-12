@@ -131,7 +131,7 @@ export const ui: Record<Lang, Copy> = {
     heroCta: 'Qoʻllanmalarni oʻqish',
     heroSecondary: 'Nashrlar',
     areasTitle: 'Qoʻllanmalar',
-    areasLead: 'Ushbu saytdagi maʼlumotlar faqat tanishish uchun berilgan va yuridik maslahat <strong>HISOBLANMAYDI</strong>.',
+    areasLead: 'Ushbu veb-saytdagi barcha maʼlumotlar faqat tanishish va axborot berish uchun moʻljallangan. Ular <strong>rasmiy yuridik maslahat emas</strong> va muayyan vaziyatlar boʻyicha huquqiy xulosa oʻrnini bosa olmaydi. Aniq huquqiy yordam olish uchun malakali yurist yoki advokatga murojaat qilishingiz tavsiya etiladi.',
     areas: [
       { title: 'Oilaviy immigratsiya', body: 'Nikoh orqali grin karta, K-1 kelin-kuyov vizasi va qarindoshlar uchun I-130 petitsiyalari.' },
       { title: 'Ish va isteʼdod vizalari', body: 'O-1, EB-1, EB-2 NIW, H-1B va L-1: asosiy yoʻllarni solishtirish.' },
