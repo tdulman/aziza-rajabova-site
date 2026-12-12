@@ -15,7 +15,7 @@ export const LINKEDIN = 'https://www.linkedin.com/in/azizarajabova/';
 export const CONTACT_EMAIL = 'contact@azizarajabova.com';
 // Rule 7.1(h): advertisements must carry the name, principal law office address and a phone number.
 export const FIRM = 'Ballon Stoll P.C.';
-export const FIRM_ADDRESS = '810 Seventh Avenue, New York, NY 10019';
+export const FIRM_ADDRESS = '1675 Broadway, 14th Floor, New York, NY 10019';
 // Aziza's own number. Empty = not rendered. Do not launch while empty.
 export const PHONE = '(818) 298-6697';
 export const telHref = (n: string) => `tel:+1${n.replace(/[^0-9]/g, '')}`;
