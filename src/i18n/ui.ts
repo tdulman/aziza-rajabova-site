@@ -127,7 +127,7 @@ export const ui: Record<Lang, Copy> = {
     nav: { areas: 'Qoʻllanmalar', about: 'Aziza haqida', pubs: 'Nashrlar', contact: 'Aloqa' },
     name: 'Aziza Rajabova', mono: 'A.R.',
     role: 'Advokat (Nyu-York shtati, AQSH)',
-    heroLead: 'Attorney and Counselor at Law, Nyu-York shtati',
+    heroLead: 'Advokat va huquqiy maslahatchi, Nyu-York shtati',
     heroCta: 'Qoʻllanmalarni oʻqish',
     heroSecondary: 'Nashrlar',
     areasTitle: 'Qoʻllanmalar',
@@ -140,7 +140,7 @@ export const ui: Record<Lang, Copy> = {
     contactTitle: 'Aloqa',
     contactLead: 'Chiqish qilishga taklif, jamoat tadbirlari, matbuot soʻrovlari va professional hamkorlik uchun.',
     contactLinkedIn: 'LinkedIn orqali bogʻlanish',
-    contactEmail: 'Email',
+    contactEmail: 'Elektron pochta',
     contactNote:
       'Ushbu sayt huquqiy xizmat koʻrsatmaydi va huquqiy murojaatlarni qabul qilmaydi. Aziza bilan ushbu sayt yoki LinkedIn orqali bogʻlanish advokat va mijoz munosabatlarini yuzaga keltirmaydi. Iltimos, maxfiy maʼlumot yubormang.',
     svc: {
@@ -153,7 +153,7 @@ export const ui: Record<Lang, Copy> = {
       others: 'Boshqa qoʻllanmalar',
     },
     footer: {
-      advertising: 'Attorney Advertising (advokatlik xizmatlari reklamasi)',
+      advertising: 'Advokatlik xizmatlari reklamasi (Attorney Advertising)',
       disclaimer: 'Saytdagi maʼlumotlar umumiy xarakterga ega va huquqiy maslahat hisoblanmaydi. Oldingi natijalar shunga oʻxshash natijani kafolatlamaydi.',
       rights: 'Barcha huquqlar himoyalangan.', privacy: 'Maxfiylik siyosati',
     },

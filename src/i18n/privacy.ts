@@ -34,10 +34,10 @@ export const privacy: Record<Lang, Privacy> = {
     updated: 'Soʻnggi yangilanish: 2026-yil dekabr (qoralama)',
     sections: [
       { h: 'Ushbu sayt haqida', p: ['Bu Nyu-York shtatida advokatlik faoliyatiga ruxsat olgan Aziza Rajabovaning shaxsiy veb-sayti. Unda uning tarjimai holi, nashrlari va umumiy maʼlumot beruvchi qoʻllanmalar joylashgan. Sayt huquqiy xizmat koʻrsatmaydi va huquqiy murojaatlarni qabul qilmaydi.'] },
-      { h: 'Qanday maʼlumotlar yigʻiladi', p: ['Saytda shakllar, foydalanuvchi hisoblari, analitika, reklama cookie fayllari va kuzatuv piksellari yoʻq.', 'Aksariyat saytlar kabi, xosting provayderi (Cloudflare) saytni koʻrsatish va himoya qilish uchun IP manzil va brauzer turi kabi texnik maʼlumotlarni avtomatik ravishda qayta ishlaydi.'] },
+      { h: 'Qanday maʼlumotlar yigʻiladi', p: ['Saytda shakllar, foydalanuvchi hisoblari, analitika, reklama kuki fayllari va kuzatuv piksellari yoʻq.', 'Aksariyat saytlar kabi, xosting provayderi saytni koʻrsatish va himoya qilish uchun IP manzil va brauzer turi kabi texnik maʼlumotlarni avtomatik ravishda qayta ishlaydi.'] },
       { h: 'Boshqa saytlarga havolalar', p: ['LinkedIn va Azizaning maqolalarini chop etgan jurnallarga havolalar sizni oʻz maxfiylik siyosatiga ega boshqa saytlarga olib boradi.'] },
-      { h: 'Agar siz bogʻlansangiz', p: ['Agar Azizaga email yoki LinkedIn orqali yozsangiz, xabaringiz faqat sizga javob berish uchun ishlatiladi. Bu advokat va mijoz munosabatlarini yuzaga keltirmaydi. Iltimos, maxfiy maʼlumot yubormang.'] },
-      { h: 'Do Not Track', p: ['Sayt tashrif buyuruvchilarni boshqa saytlarda kuzatmaydi, shuning uchun Do Not Track signali yuborilgan yoki yuborilmaganidan qatʼi nazar, barcha tashrif buyuruvchilarga bir xil munosabatda boʻladi.'] },
+      { h: 'Agar siz bogʻlansangiz', p: ['Agar Azizaga elektron pochta yoki LinkedIn orqali yozsangiz, xabaringiz faqat sizga javob berish uchun ishlatiladi. Bu advokat va mijoz munosabatlarini yuzaga keltirmaydi. Iltimos, maxfiy maʼlumot yubormang.'] },
+      { h: '«Kuzatmang» signali', p: ['Sayt tashrif buyuruvchilarni boshqa saytlarda kuzatmaydi, shuning uchun brauzer «Kuzatmang» signalini yuborgan yoki yubormaganidan qatʼi nazar, barcha tashrif buyuruvchilarga bir xil munosabatda boʻladi.'] },
       { h: 'Oʻzgarishlar', p: ['Agar siyosat oʻzgarsa, yangi versiya ushbu sahifada yangi sana bilan eʼlon qilinadi.'] },
     ],
   },

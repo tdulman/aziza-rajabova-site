@@ -70,19 +70,19 @@ export const profile: Record<Lang, Profile> = {
   },
   uz: {
     creds: [
-      { value: 'LL.M.', label: 'Penn State Law' },
-      { value: 'LL.B.', label: 'Jahon iqtisodiyoti va diplomatiya universiteti' },
+      { value: 'Huquq magistri', label: 'Pensilvaniya shtat universiteti' },
+      { value: 'Huquq bakalavri', label: 'Jahon iqtisodiyoti va diplomatiya universiteti' },
       { value: 'Advokatlik ruxsati', label: 'Nyu-York shtati' },
     ],
     bio: [
       'Aziza Rajabova Nyu-Yorkda faoliyat yurituvchi advokat boʻlib, ingliz, rus va oʻzbek tillarida soʻzlashadi. U Jizzaxda tugʻilgan, Toshkentdagi Jahon iqtisodiyoti va diplomatiya universitetida xalqaro huquqni oʻrgangan.',
-      'U Penn State Law’da grant asosida LL.M. darajasini olgan va Nyu-York shtatida advokatlik faoliyatiga ruxsat olgan. Manhettendagi yuridik firmaga qoʻshilishdan oldin Aziza Pensilvaniyadagi Centre County jamoat himoyachisi boshqarmasida pro bono asosida ishlab, jinoyat huquqi sohasida, shuningdek Pensilvaniyadagi RE/MAX Centre Realty kompaniyasida yuridik yordamchi sifatida ishlab, koʻchmas mulk sohasida tajriba orttirgan.',
+      'U Pensilvaniya shtat universitetining yuridik maktabida grant asosida huquq magistri darajasini olgan va Nyu-York shtatida advokatlik faoliyatiga ruxsat olgan. Manhettendagi yuridik firmaga qoʻshilishdan oldin Aziza Pensilvaniyadagi Sentr okrugi jamoat himoyachisi boshqarmasida bepul asosda ishlab, jinoyat huquqi sohasida, shuningdek Pensilvaniyadagi «Ri/Maks Sentr Rielti» koʻchmas mulk agentligida yuridik yordamchi sifatida ishlab, koʻchmas mulk sohasida tajriba orttirgan.',
       'Uning sunʼiy intellekt, maxfiylik va maʼlumotlar himoyasi boʻyicha tadqiqotlari beshta jurnalda chop etilgan.',
     ],
     quote: 'Har bir ish alohida, diqqat bilan yondashuvga loyiq.',
     timelineTitle: 'Tajriba va taʼlim',
     timeline: [
-      { years: '2022 – 2023', title: 'LL.M., Penn State Law', place: 'Pensilvaniya, AQSH' },
+      { years: '2022 – 2023', title: 'Huquq magistri, Pensilvaniya shtat universiteti', place: 'Pensilvaniya, AQSH' },
       { years: '2018 – 2022', title: 'Bakalavr, xalqaro huquq', place: 'Jahon iqtisodiyoti va diplomatiya universiteti, Toshkent' },
     ],
     pubTitle: 'Nashrlar',

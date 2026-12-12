@@ -132,10 +132,10 @@ export const services: Service[] = [
         { title: 'Profilni koʻrib chiqish', body: 'Taʼlim, ish tajribasi, yutuqlar va ish beruvchi mavjudligi qaysi toifalar real ekanini koʻrsatadi.' },
         { title: 'Yoʻllarni solishtirish', body: 'Masalan, vaqtinchalik ish uchun O-1 yoki H-1B, grin karta uchun esa baʼzi hollarda ish beruvchisiz EB-1A yoki EB-2 NIW.' },
         { title: 'Dalillarni toʻplash', body: 'Isteʼdod toifalari dalillarga tayanadi: nashrlar, mukofotlar, matbuot, tavsiya xatlari va taʼsiringizni tasdiqlovchi hujjatlar.' },
-        { title: 'Topshirish va kuzatish', body: 'Petitsiya topshirilgach, USCIS qoʻshimcha dalil soʻrashi mumkin. Tasdiqdan soʻng maqomdagi keyingi qadam muddat tugashidan ancha oldin rejalashtiriladi.' },
+        { title: 'Topshirish va kuzatish', body: 'Petitsiya topshirilgach, AQSH Fuqarolik va immigratsiya xizmati qoʻshimcha dalil soʻrashi mumkin. Tasdiqdan soʻng maqomdagi keyingi qadam muddat tugashidan ancha oldin rejalashtiriladi.' },
       ],
       faq: [
-        { q: 'Grin karta uchun ish beruvchi kerakmi?', a: 'Har doim emas. EB-1A (favqulodda qobiliyat) va EB-2 National Interest Waiver baʼzi odamlarga oʻzlari uchun petitsiya topshirish imkonini beradi.' },
+        { q: 'Grin karta uchun ish beruvchi kerakmi?', a: 'Har doim emas. EB-1A (favqulodda qobiliyat) va EB-2 NIW (milliy manfaatlar asosida istisno) baʼzi odamlarga oʻzlari uchun petitsiya topshirish imkonini beradi.' },
         { q: 'H-1B lotereya orqali hal qilinadimi?', a: 'Yangi H-1B arizalarining aksariyati yillik kvota va tanlovga tushadi. Universitetlar kabi baʼzi ish beruvchilar kvotadan ozod.' },
       ],
     },
