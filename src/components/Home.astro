@@ -18,7 +18,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-text">
-          <h1>Aziza Rajabova</h1>
+          <h1>{t.name}</h1>
           <p class="hero-lead">{t.heroLead}</p>
           <div class="actions">
             <a class="btn btn-primary" href="#areas">{t.heroCta}</a>
@@ -29,9 +29,9 @@ const pad = (n: number) => String(n).padStart(2, '0');
         <figure class="plate">
           <div class="frame"><picture>
             <source type="image/webp" srcset="/images/aziza-hero-480.webp 480w, /images/aziza-hero-800.webp 800w" sizes="(max-width: 860px) 80vw, 440px" />
-            <img src="/images/aziza-hero-800.jpg" srcset="/images/aziza-hero-480.jpg 480w, /images/aziza-hero-800.jpg 800w" sizes="(max-width: 860px) 80vw, 440px" width="800" height="1000" alt="Aziza Rajabova" fetchpriority="high" decoding="async" />
+            <img src="/images/aziza-hero-800.jpg" srcset="/images/aziza-hero-480.jpg 480w, /images/aziza-hero-800.jpg 800w" sizes="(max-width: 860px) 80vw, 440px" width="800" height="1000" alt={t.name} fetchpriority="high" decoding="async" />
           </picture></div>
-          <figcaption><strong>Aziza Rajabova</strong><span>{t.role}</span></figcaption>
+          <figcaption><strong>{t.name}</strong><span>{t.role}</span></figcaption>
         </figure>
       </div>
       <div class="creds">

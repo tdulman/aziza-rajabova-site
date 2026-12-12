@@ -48,19 +48,19 @@ export const profile: Record<Lang, Profile> = {
   },
   ru: {
     creds: [
-      { value: 'LL.M.', label: 'Penn State Law' },
-      { value: 'LL.B.', label: 'Университет мировой экономики и дипломатии' },
+      { value: 'Магистр права', label: 'Пенсильванский государственный университет' },
+      { value: 'Бакалавр права', label: 'Университет мировой экономики и дипломатии' },
       { value: 'Допуск к практике', label: 'Штат Нью-Йорк' },
     ],
     bio: [
       'Азиза Раджабова — адвокат в Нью-Йорке, владеющая английским, русским и узбекским языками. Она родилась в Джизаке, изучала международное право в Университете мировой экономики и дипломатии в Ташкенте.',
-      'Она получила степень LL.M. в Penn State Law по стипендии и допущена к адвокатской практике в штате Нью-Йорк. До прихода в юридическую фирму на Манхэттене Азиза получила опыт в уголовном праве, работая на общественных началах (pro bono) в Управлении общественного защитника округа Сентр (Centre County Public Defender’s Office) в Пенсильвании, а также в сфере недвижимости, работая юридическим ассистентом в RE/MAX Centre Realty в Пенсильвании.',
+      'Она получила степень магистра права в юридической школе Пенсильванского государственного университета по стипендии и допущена к адвокатской практике в штате Нью-Йорк. До прихода в юридическую фирму на Манхэттене Азиза получила опыт в уголовном праве, работая на общественных началах в Управлении общественного защитника округа Сентр в Пенсильвании, а также в сфере недвижимости, работая юридическим ассистентом в агентстве недвижимости «Ри/Макс Сентр Риэлти» в Пенсильвании.',
       'Её исследования об искусственном интеллекте, конфиденциальности и защите данных опубликованы в пяти журналах.',
     ],
     quote: 'Каждое дело заслуживает отдельного, внимательного подхода.',
     timelineTitle: 'Опыт и образование',
     timeline: [
-      { years: '2022 – 2023', title: 'LL.M., Penn State Law', place: 'Пенсильвания, США' },
+      { years: '2022 – 2023', title: 'Магистр права, Пенсильванский государственный университет', place: 'Пенсильвания, США' },
       { years: '2018 – 2022', title: 'Бакалавр, международное право', place: 'Университет мировой экономики и дипломатии, Ташкент' },
     ],
     pubTitle: 'Публикации',
@@ -76,7 +76,7 @@ export const profile: Record<Lang, Profile> = {
     ],
     bio: [
       'Aziza Rajabova Nyu-Yorkda faoliyat yurituvchi advokat boʻlib, ingliz, rus va oʻzbek tillarida soʻzlashadi. U Jizzaxda tugʻilgan, Toshkentdagi Jahon iqtisodiyoti va diplomatiya universitetida xalqaro huquqni oʻrgangan.',
-      'U Penn State Law’da grant asosida LL.M. darajasini olgan va Nyu-York shtatida advokatlik faoliyatiga ruxsat olgan. Manhettendagi yuridik firmaga qoʻshilishdan oldin Aziza Pensilvaniyadagi Centre County jamoat himoyachisi boshqarmasida (Centre County Public Defender’s Office) pro bono asosida ishlab, jinoyat huquqi sohasida, shuningdek Pensilvaniyadagi RE/MAX Centre Realty kompaniyasida yuridik yordamchi sifatida ishlab, koʻchmas mulk sohasida tajriba orttirgan.',
+      'U Penn State Law’da grant asosida LL.M. darajasini olgan va Nyu-York shtatida advokatlik faoliyatiga ruxsat olgan. Manhettendagi yuridik firmaga qoʻshilishdan oldin Aziza Pensilvaniyadagi Centre County jamoat himoyachisi boshqarmasida pro bono asosida ishlab, jinoyat huquqi sohasida, shuningdek Pensilvaniyadagi RE/MAX Centre Realty kompaniyasida yuridik yordamchi sifatida ishlab, koʻchmas mulk sohasida tajriba orttirgan.',
       'Uning sunʼiy intellekt, maxfiylik va maʼlumotlar himoyasi boʻyicha tadqiqotlari beshta jurnalda chop etilgan.',
     ],
     quote: 'Har bir ish alohida, diqqat bilan yondashuvga loyiq.',

@@ -11,7 +11,7 @@ const s = service[lang];
 const alternates = Object.fromEntries((Object.keys(languages) as Lang[]).map((l) => [l, servicePath(l, service.slug)])) as Record<Lang, string>;
 const others = services.filter((x) => x.slug !== service.slug);
 ---
-<Base lang={lang} title={`${s.title} · Aziza Rajabova`} description={s.metaDescription} alternates={alternates}>
+<Base lang={lang} title={`${s.title} · ${t.name}`} description={s.metaDescription} alternates={alternates}>
   <Header lang={lang} alternates={alternates} />
   <main>
     <section class="intro">

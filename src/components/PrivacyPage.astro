@@ -2,14 +2,14 @@
 import Base from '../layouts/Base.astro';
 import Header from './Header.astro';
 import Footer from './Footer.astro';
-import { languages, privacyPath, type Lang } from '../i18n/ui';
+import { ui, languages, privacyPath, type Lang } from '../i18n/ui';
 import { privacy } from '../i18n/privacy';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = privacy[lang];
 const alternates = Object.fromEntries((Object.keys(languages) as Lang[]).map((l) => [l, privacyPath(l)])) as Record<Lang, string>;
 ---
-<Base lang={lang} title={`${t.title} · Aziza Rajabova`} description={t.title} alternates={alternates}>
+<Base lang={lang} title={`${t.title} · ${ui[lang].name}`} description={t.title} alternates={alternates}>
   <Header lang={lang} alternates={alternates} />
   <main class="band">
     <article class="wrap doc">

@@ -8,7 +8,7 @@ const year = new Date().getFullYear();
   <div class="wrap">
     <p class="adv">{t.footer.advertising}</p>
     <p>{t.footer.disclaimer}</p>
-    <p>© {year} Aziza Rajabova. {t.footer.rights} · <a href={privacyPath(Astro.props.lang)}>{t.footer.privacy}</a></p>
+    <p>© {year} {t.name}. {t.footer.rights} · <a href={privacyPath(Astro.props.lang)}>{t.footer.privacy}</a></p>
   </div>
 </footer>
 <style>

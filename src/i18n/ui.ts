@@ -19,6 +19,8 @@ type Copy = {
   metaTitle: string;
   metaDescription: string;
   nav: { areas: string; about: string; pubs: string; contact: string };
+  name: string;
+  mono: string;
   role: string;
   heroLead: string;
   heroCta: string;
@@ -43,6 +45,7 @@ export const ui: Record<Lang, Copy> = {
     metaDescription:
       'Aziza Rajabova is a New York attorney. Biography, publications on privacy and data protection, and general guides to U.S. immigration law in English, Russian and Uzbek.',
     nav: { areas: 'Guides', about: 'About', pubs: 'Publications', contact: 'Contact' },
+    name: 'Aziza Rajabova', mono: 'A.R.',
     role: 'Attorney · New York',
     heroLead: 'Attorney and Counselor at Law, State of New York',
     heroCta: 'Read the guides',
@@ -82,8 +85,9 @@ export const ui: Record<Lang, Copy> = {
     metaDescription:
       'Азиза Раджабова — адвокат в Нью-Йорке. Биография, публикации о конфиденциальности и защите данных и общие обзоры иммиграционного права США на русском, английском и узбекском.',
     nav: { areas: 'Обзоры', about: 'Об Азизе', pubs: 'Публикации', contact: 'Контакты' },
+    name: 'Азиза Раджабова', mono: 'А.Р.',
     role: 'Адвокат (штат Нью-Йорк, США)',
-    heroLead: 'Attorney and Counselor at Law, штат Нью-Йорк',
+    heroLead: 'Адвокат и юридический консультант, штат Нью-Йорк',
     heroCta: 'Читать обзоры',
     heroSecondary: 'Публикации',
     areasTitle: 'Обзоры',
@@ -96,7 +100,7 @@ export const ui: Record<Lang, Copy> = {
     contactTitle: 'Контакты',
     contactLead: 'Для приглашений выступить, общественных мероприятий, запросов СМИ и профессионального сотрудничества.',
     contactLinkedIn: 'Связаться в LinkedIn',
-    contactEmail: 'Email',
+    contactEmail: 'Эл. почта',
     contactNote:
       'Этот сайт не предлагает юридических услуг и не принимает юридических запросов. Обращение к Азизе через этот сайт или LinkedIn не создаёт отношений адвоката и клиента. Пожалуйста, не отправляйте конфиденциальную информацию.',
     svc: {
@@ -109,7 +113,7 @@ export const ui: Record<Lang, Copy> = {
       others: 'Другие обзоры',
     },
     footer: {
-      advertising: 'Attorney Advertising (реклама адвокатских услуг)',
+      advertising: 'Реклама адвокатских услуг (Attorney Advertising)',
       disclaimer: 'Информация на сайте носит общий характер и не является юридической консультацией. Прошлые результаты не гарантируют аналогичного исхода.',
       rights: 'Все права защищены.', privacy: 'Политика конфиденциальности',
     },
@@ -121,6 +125,7 @@ export const ui: Record<Lang, Copy> = {
     metaDescription:
       'Aziza Rajabova Nyu-Yorkdagi advokat. Tarjimai hol, maxfiylik va maʼlumotlar himoyasi boʻyicha nashrlar hamda AQSH immigratsiya huquqi boʻyicha oʻzbek, rus va ingliz tillarida umumiy qoʻllanmalar.',
     nav: { areas: 'Qoʻllanmalar', about: 'Aziza haqida', pubs: 'Nashrlar', contact: 'Aloqa' },
+    name: 'Aziza Rajabova', mono: 'A.R.',
     role: 'Advokat (Nyu-York shtati, AQSH)',
     heroLead: 'Attorney and Counselor at Law, Nyu-York shtati',
     heroCta: 'Qoʻllanmalarni oʻqish',
