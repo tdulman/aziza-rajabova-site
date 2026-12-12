@@ -44,12 +44,11 @@ export const ui: Record<Lang, Copy> = {
       'Aziza Rajabova is a New York attorney. Biography, publications on privacy and data protection, and general guides to U.S. immigration law in English, Russian and Uzbek.',
     nav: { areas: 'Guides', about: 'About', pubs: 'Publications', contact: 'Contact' },
     role: 'Attorney · New York',
-    heroLead:
-      'New York attorney. Her work and writing focus on U.S. immigration law and data privacy, in English, Russian and Uzbek.',
+    heroLead: 'Attorney and Counselor at Law, State of New York',
     heroCta: 'Read the guides',
     heroSecondary: 'Publications',
     areasTitle: 'Guides',
-    areasLead: 'Plain-language overviews of U.S. immigration law. General information only, not legal advice.',
+    areasLead: 'GENERAL INFORMATION ONLY, NOT LEGAL ADVICE.',
     areas: [
       { title: 'Family immigration', body: 'Marriage-based green cards, K-1 fiancé(e) visas and I-130 petitions for relatives.' },
       { title: 'Work & talent visas', body: 'O-1, EB-1, EB-2 NIW, H-1B and L-1: how the main routes compare.' },
@@ -84,12 +83,11 @@ export const ui: Record<Lang, Copy> = {
       'Азиза Раджабова — адвокат в Нью-Йорке. Биография, публикации о конфиденциальности и защите данных и общие обзоры иммиграционного права США на русском, английском и узбекском.',
     nav: { areas: 'Обзоры', about: 'Об Азизе', pubs: 'Публикации', contact: 'Контакты' },
     role: 'Адвокат (штат Нью-Йорк, США)',
-    heroLead:
-      'Адвокат в Нью-Йорке. Её работа и публикации посвящены иммиграционному праву США и защите данных, на английском, русском и узбекском языках.',
+    heroLead: 'Attorney and Counselor at Law, штат Нью-Йорк',
     heroCta: 'Читать обзоры',
     heroSecondary: 'Публикации',
     areasTitle: 'Обзоры',
-    areasLead: 'Понятные обзоры иммиграционного права США. Только общая информация, не юридическая консультация.',
+    areasLead: 'ТОЛЬКО ОБЩАЯ ИНФОРМАЦИЯ, НЕ ЮРИДИЧЕСКАЯ КОНСУЛЬТАЦИЯ.',
     areas: [
       { title: 'Семейная иммиграция', body: 'Грин-карта через брак, виза невесты K-1 и петиции I-130 для родственников.' },
       { title: 'Рабочие и талант-визы', body: 'O-1, EB-1, EB-2 NIW, H-1B и L-1: сравнение основных путей.' },
@@ -124,12 +122,11 @@ export const ui: Record<Lang, Copy> = {
       'Aziza Rajabova Nyu-Yorkdagi advokat. Tarjimai hol, maxfiylik va maʼlumotlar himoyasi boʻyicha nashrlar hamda AQSH immigratsiya huquqi boʻyicha oʻzbek, rus va ingliz tillarida umumiy qoʻllanmalar.',
     nav: { areas: 'Qoʻllanmalar', about: 'Aziza haqida', pubs: 'Nashrlar', contact: 'Aloqa' },
     role: 'Advokat (Nyu-York shtati, AQSH)',
-    heroLead:
-      'Nyu-Yorkdagi advokat. Uning faoliyati va maqolalari AQSH immigratsiya huquqi va maʼlumotlar himoyasiga bagʻishlangan, ingliz, rus va oʻzbek tillarida.',
+    heroLead: 'Attorney and Counselor at Law, Nyu-York shtati',
     heroCta: 'Qoʻllanmalarni oʻqish',
     heroSecondary: 'Nashrlar',
     areasTitle: 'Qoʻllanmalar',
-    areasLead: 'AQSH immigratsiya huquqi boʻyicha tushunarli sharhlar. Faqat umumiy maʼlumot, huquqiy maslahat emas.',
+    areasLead: 'FAQAT UMUMIY MAʼLUMOT, HUQUQIY MASLAHAT EMAS.',
     areas: [
       { title: 'Oilaviy immigratsiya', body: 'Nikoh orqali grin karta, K-1 kelin-kuyov vizasi va qarindoshlar uchun I-130 petitsiyalari.' },
       { title: 'Ish va isteʼdod vizalari', body: 'O-1, EB-1, EB-2 NIW, H-1B va L-1: asosiy yoʻllarni solishtirish.' },

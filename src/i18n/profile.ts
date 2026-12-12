@@ -15,7 +15,6 @@ type Profile = {
   creds: { value: string; label: string }[];
   bio: string[];
   quote: string;
-  quoteSource: string;
   timelineTitle: string;
   timeline: { years: string; title: string; place: string }[];
   examsTitle: string;
@@ -36,15 +35,12 @@ export const profile: Record<Lang, Profile> = {
     ],
     bio: [
       'Aziza Rajabova is a New York attorney who speaks English, Russian and Uzbek. Born in Jizzakh, Uzbekistan, she studied international law at the University of World Economy and Diplomacy in Tashkent and completed a legal internship in the consular department of Uzbekistan’s Ministry of Foreign Affairs.',
-      'She earned her LL.M. at Penn State Law on a scholarship and, in July 2025, passed the New York bar examination (UBE) on her first attempt, together with the MPRE and the New York Law Examination, and is admitted to practise law in New York. She joined a Manhattan law firm in 2023 as a law clerk, working on immigration, civil rights, real estate and corporate matters, and has practised there as an attorney since her admission in 2026.',
+      'She earned her LL.M. at Penn State Law on a scholarship and, in July 2025, passed the New York bar examination (UBE) on her first attempt, together with the MPRE and the New York Law Examination, and is admitted to practise law in New York. Before joining Ballon Stoll P.C., Aziza gained experience in criminal law through her pro bono work with the Centre County Public Defender’s Office in Pennsylvania, as well as in real estate through her work as a legal assistant at RE/MAX Centre Realty in Pennsylvania.',
       'Her research on artificial intelligence, privacy and data protection has been published in five journals.',
     ],
-    quote: 'Law is not just legislation. It is trust.',
-    quoteSource: 'Interview with UzA, April 2026',
+    quote: 'Every case deserves its own careful attention.',
     timelineTitle: 'Experience and education',
     timeline: [
-      { years: '2026 – present', title: 'Attorney, law firm in Manhattan', place: 'Immigration matters' },
-      { years: '2023 – 2026', title: 'Law clerk, law firm in Manhattan', place: 'Immigration, civil rights, real estate and corporate matters' },
       { years: '2022 – 2023', title: 'LL.M., Penn State Law', place: 'Pennsylvania, USA' },
       { years: '2021 – 2022', title: 'Legal intern, consular department', place: 'Ministry of Foreign Affairs of Uzbekistan' },
       { years: '2018 – 2022', title: 'LL.B., International Law', place: 'University of World Economy and Diplomacy, Tashkent' },
@@ -65,15 +61,12 @@ export const profile: Record<Lang, Profile> = {
     ],
     bio: [
       'Азиза Раджабова — адвокат в Нью-Йорке, владеющая английским, русским и узбекским языками. Она родилась в Джизаке, изучала международное право в Университете мировой экономики и дипломатии в Ташкенте и прошла юридическую практику в консульском управлении Министерства иностранных дел Узбекистана.',
-      'Она получила степень LL.M. в Penn State Law по стипендии, а в июле 2025 года с первой попытки сдала адвокатский экзамен Нью-Йорка (UBE), а также MPRE и New York Law Examination, и допущена к адвокатской практике в штате Нью-Йорк. В 2023 году она пришла в юридическую фирму на Манхэттене в качестве помощника юриста (law clerk) и работала над делами в области иммиграции, гражданских прав, недвижимости и корпоративного права, а после допуска к практике в 2026 году работает там адвокатом.',
+      'Она получила степень LL.M. в Penn State Law по стипендии, а в июле 2025 года с первой попытки сдала адвокатский экзамен Нью-Йорка (UBE), а также MPRE и New York Law Examination, и допущена к адвокатской практике в штате Нью-Йорк. До прихода в Ballon Stoll P.C. Азиза получила опыт в уголовном праве, работая на общественных началах (pro bono) в Управлении общественного защитника округа Сентр (Centre County Public Defender’s Office) в Пенсильвании, а также в сфере недвижимости, работая юридическим ассистентом в RE/MAX Centre Realty в Пенсильвании.',
       'Её исследования об искусственном интеллекте, конфиденциальности и защите данных опубликованы в пяти журналах.',
     ],
-    quote: 'Право — это не только законы. Это доверие.',
-    quoteSource: 'Интервью UzA, апрель 2026',
+    quote: 'Каждое дело заслуживает отдельного, внимательного подхода.',
     timelineTitle: 'Опыт и образование',
     timeline: [
-      { years: '2026 – наст. время', title: 'Адвокат, юридическая фирма на Манхэттене', place: 'Иммиграционные дела' },
-      { years: '2023 – 2026', title: 'Помощник юриста (law clerk), юридическая фирма на Манхэттене', place: 'Иммиграция, гражданские права, недвижимость, корпоративные вопросы' },
       { years: '2022 – 2023', title: 'LL.M., Penn State Law', place: 'Пенсильвания, США' },
       { years: '2021 – 2022', title: 'Юридическая практика, консульское управление', place: 'Министерство иностранных дел Узбекистана' },
       { years: '2018 – 2022', title: 'Бакалавр, международное право', place: 'Университет мировой экономики и дипломатии, Ташкент' },
@@ -94,15 +87,12 @@ export const profile: Record<Lang, Profile> = {
     ],
     bio: [
       'Aziza Rajabova Nyu-Yorkda faoliyat yurituvchi advokat boʻlib, ingliz, rus va oʻzbek tillarida soʻzlashadi. U Jizzaxda tugʻilgan, Toshkentdagi Jahon iqtisodiyoti va diplomatiya universitetida xalqaro huquqni oʻrgangan hamda Oʻzbekiston Tashqi ishlar vazirligining konsullik boshqarmasida yuridik amaliyot oʻtagan.',
-      'U Penn State Law’da grant asosida LL.M. darajasini olgan va 2025-yil iyul oyida Nyu-York advokatlik imtihonini (UBE) birinchi urinishdayoq topshirgan, shuningdek MPRE va New York Law Examination imtihonlarini ham topshirgan va Nyu-York shtatida advokatlik faoliyatiga ruxsat olgan. U 2023-yilda Manhettendagi yuridik firmaga yuridik yordamchi (law clerk) sifatida kelib, immigratsiya, fuqarolik huquqlari, koʻchmas mulk va korporativ masalalar ustida ishlagan, 2026-yilda advokatlik faoliyatiga ruxsat olgach esa u yerda advokat sifatida ishlaydi.',
+      'U Penn State Law’da grant asosida LL.M. darajasini olgan va 2025-yil iyul oyida Nyu-York advokatlik imtihonini (UBE) birinchi urinishdayoq topshirgan, shuningdek MPRE va New York Law Examination imtihonlarini ham topshirgan va Nyu-York shtatida advokatlik faoliyatiga ruxsat olgan. Ballon Stoll P.C.ga qoʻshilishdan oldin Aziza Pensilvaniyadagi Centre County jamoat himoyachisi boshqarmasida (Centre County Public Defender’s Office) pro bono asosida ishlab, jinoyat huquqi sohasida, shuningdek Pensilvaniyadagi RE/MAX Centre Realty kompaniyasida yuridik yordamchi sifatida ishlab, koʻchmas mulk sohasida tajriba orttirgan.',
       'Uning sunʼiy intellekt, maxfiylik va maʼlumotlar himoyasi boʻyicha tadqiqotlari beshta jurnalda chop etilgan.',
     ],
-    quote: 'Huquq faqat qonun emas. Bu ishonchdir.',
-    quoteSource: 'UzA bilan suhbat, 2026-yil aprel',
+    quote: 'Har bir ish alohida, diqqat bilan yondashuvga loyiq.',
     timelineTitle: 'Tajriba va taʼlim',
     timeline: [
-      { years: '2026 – hozirgacha', title: 'Advokat, Manhettendagi yuridik firma', place: 'Immigratsiya masalalari' },
-      { years: '2023 – 2026', title: 'Yuridik yordamchi (law clerk), Manhettendagi yuridik firma', place: 'Immigratsiya, fuqarolik huquqlari, koʻchmas mulk va korporativ masalalar' },
       { years: '2022 – 2023', title: 'LL.M., Penn State Law', place: 'Pensilvaniya, AQSH' },
       { years: '2021 – 2022', title: 'Yuridik amaliyotchi, konsullik boshqarmasi', place: 'Oʻzbekiston Tashqi ishlar vazirligi' },
       { years: '2018 – 2022', title: 'Bakalavr, xalqaro huquq', place: 'Jahon iqtisodiyoti va diplomatiya universiteti, Toshkent' },
