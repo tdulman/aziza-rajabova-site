@@ -17,8 +17,8 @@ export const CONTACT_EMAIL = '';
 export const FIRM = 'Ballon Stoll P.C.';
 export const FIRM_ADDRESS = '810 Seventh Avenue, New York, NY 10019';
 // Aziza's own number. Empty = not rendered. Do not launch while empty.
-export const PHONE = '';
-export const telHref = (n: string) => `tel:${n.replace(/[^0-9+]/g, '')}`;
+export const PHONE = '(818) 298-6697';
+export const telHref = (n: string) => `tel:+1${n.replace(/[^0-9]/g, '')}`;
 
 type Copy = {
   htmlLang: string;
