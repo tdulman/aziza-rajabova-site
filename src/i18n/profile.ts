@@ -33,7 +33,6 @@ export const profile: Record<Lang, Profile> = {
     bio: [
       'Aziza Rajabova is a New York attorney who speaks English, Russian and Uzbek. Born in Jizzakh, Uzbekistan, she studied international law at the University of World Economy and Diplomacy in Tashkent.',
       'She earned her LL.M. at Penn State Law on a scholarship and is admitted to practise law in New York. Before joining a Manhattan law firm, Aziza gained experience in criminal law through her pro bono work with the Centre County Public Defender’s Office in Pennsylvania, as well as in real estate through her work as a legal assistant at RE/MAX Centre Realty in Pennsylvania.',
-      'Her research on artificial intelligence, privacy and data protection has been published in five journals.',
     ],
     quote: 'Every case deserves its own careful attention.',
     timelineTitle: 'Experience and education',
@@ -55,7 +54,6 @@ export const profile: Record<Lang, Profile> = {
     bio: [
       'Азиза Раджабова — адвокат в Нью-Йорке, владеющая английским, русским и узбекским языками. Она родилась в Джизаке, изучала международное право в Университете мировой экономики и дипломатии в Ташкенте.',
       'Она получила степень магистра права в юридической школе Пенсильванского государственного университета по стипендии и допущена к адвокатской практике в штате Нью-Йорк. До прихода в юридическую фирму на Манхэттене Азиза получила опыт в уголовном праве, безвозмездно работая в офисе государственного защитника (службы, которая бесплатно защищает обвиняемых в суде) округа Сентр в Пенсильвании, а также в сфере недвижимости, работая юридическим ассистентом в агентстве недвижимости RE/MAX Centre Realty в Пенсильвании.',
-      'Её исследования об искусственном интеллекте, конфиденциальности и защите данных опубликованы в пяти журналах.',
     ],
     quote: 'Каждое дело заслуживает отдельного, внимательного подхода.',
     timelineTitle: 'Опыт и образование',
@@ -77,7 +75,6 @@ export const profile: Record<Lang, Profile> = {
     bio: [
       'Aziza Rajabova Nyu-Yorkda faoliyat yurituvchi advokat boʻlib, ingliz, rus va oʻzbek tillarida soʻzlashadi. U Jizzaxda tugʻilgan, Toshkentdagi Jahon iqtisodiyoti va diplomatiya universitetida xalqaro huquqni oʻrgangan.',
       'U Pensilvaniya shtat universitetining yuridik maktabida grant asosida huquq magistri darajasini olgan va hozirda Nyu-York shtatida litsenziyalangan advokat hisoblanadi. Manhettendagi yuridik firmaga ishga kirishdan oldin Aziza Pensilvaniya shtatidagi Sentr okrugi davlat himoyachisi idorasida (sudda ayblanuvchilarni bepul himoya qiluvchi xizmat) koʻngilli sifatida ishlab, jinoyat huquqi boʻyicha tajriba orttirgan. Shuningdek, Pensilvaniyadagi RE/MAX Centre Realty koʻchmas mulk agentligida yuridik yordamchi boʻlib ishlab, koʻchmas mulk sohasida ham tajriba toʻplagan.',
-      'Uning sunʼiy intellekt, maxfiylik va maʼlumotlar himoyasi boʻyicha tadqiqotlari beshta jurnalda chop etilgan.',
     ],
     quote: 'Har bir ish alohida, diqqat bilan yondashuvga loyiq.',
     timelineTitle: 'Tajriba va taʼlim',
