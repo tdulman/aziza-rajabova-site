@@ -35,7 +35,7 @@ export const profile: Record<Lang, Profile> = {
     ],
     bio: [
       'Aziza Rajabova is a New York attorney who speaks English, Russian and Uzbek. Born in Jizzakh, Uzbekistan, she studied international law at the University of World Economy and Diplomacy in Tashkent and completed a legal internship in the consular department of Uzbekistan’s Ministry of Foreign Affairs.',
-      'She earned her LL.M. at Penn State Law on a scholarship and, in July 2025, passed the New York bar examination (UBE) on her first attempt, together with the MPRE and the New York Law Examination, and is admitted to practise law in New York. Before joining Ballon Stoll P.C., Aziza gained experience in criminal law through her pro bono work with the Centre County Public Defender’s Office in Pennsylvania, as well as in real estate through her work as a legal assistant at RE/MAX Centre Realty in Pennsylvania.',
+      'She earned her LL.M. at Penn State Law on a scholarship and, in July 2025, passed the New York bar examination (UBE) on her first attempt, together with the MPRE and the New York Law Examination, and is admitted to practise law in New York. Before joining a Manhattan law firm, Aziza gained experience in criminal law through her pro bono work with the Centre County Public Defender’s Office in Pennsylvania, as well as in real estate through her work as a legal assistant at RE/MAX Centre Realty in Pennsylvania.',
       'Her research on artificial intelligence, privacy and data protection has been published in five journals.',
     ],
     quote: 'Every case deserves its own careful attention.',
@@ -61,7 +61,7 @@ export const profile: Record<Lang, Profile> = {
     ],
     bio: [
       'Азиза Раджабова — адвокат в Нью-Йорке, владеющая английским, русским и узбекским языками. Она родилась в Джизаке, изучала международное право в Университете мировой экономики и дипломатии в Ташкенте и прошла юридическую практику в консульском управлении Министерства иностранных дел Узбекистана.',
-      'Она получила степень LL.M. в Penn State Law по стипендии, а в июле 2025 года с первой попытки сдала адвокатский экзамен Нью-Йорка (UBE), а также MPRE и New York Law Examination, и допущена к адвокатской практике в штате Нью-Йорк. До прихода в Ballon Stoll P.C. Азиза получила опыт в уголовном праве, работая на общественных началах (pro bono) в Управлении общественного защитника округа Сентр (Centre County Public Defender’s Office) в Пенсильвании, а также в сфере недвижимости, работая юридическим ассистентом в RE/MAX Centre Realty в Пенсильвании.',
+      'Она получила степень LL.M. в Penn State Law по стипендии, а в июле 2025 года с первой попытки сдала адвокатский экзамен Нью-Йорка (UBE), а также MPRE и New York Law Examination, и допущена к адвокатской практике в штате Нью-Йорк. До прихода в юридическую фирму на Манхэттене Азиза получила опыт в уголовном праве, работая на общественных началах (pro bono) в Управлении общественного защитника округа Сентр (Centre County Public Defender’s Office) в Пенсильвании, а также в сфере недвижимости, работая юридическим ассистентом в RE/MAX Centre Realty в Пенсильвании.',
       'Её исследования об искусственном интеллекте, конфиденциальности и защите данных опубликованы в пяти журналах.',
     ],
     quote: 'Каждое дело заслуживает отдельного, внимательного подхода.',
@@ -87,7 +87,7 @@ export const profile: Record<Lang, Profile> = {
     ],
     bio: [
       'Aziza Rajabova Nyu-Yorkda faoliyat yurituvchi advokat boʻlib, ingliz, rus va oʻzbek tillarida soʻzlashadi. U Jizzaxda tugʻilgan, Toshkentdagi Jahon iqtisodiyoti va diplomatiya universitetida xalqaro huquqni oʻrgangan hamda Oʻzbekiston Tashqi ishlar vazirligining konsullik boshqarmasida yuridik amaliyot oʻtagan.',
-      'U Penn State Law’da grant asosida LL.M. darajasini olgan va 2025-yil iyul oyida Nyu-York advokatlik imtihonini (UBE) birinchi urinishdayoq topshirgan, shuningdek MPRE va New York Law Examination imtihonlarini ham topshirgan va Nyu-York shtatida advokatlik faoliyatiga ruxsat olgan. Ballon Stoll P.C.ga qoʻshilishdan oldin Aziza Pensilvaniyadagi Centre County jamoat himoyachisi boshqarmasida (Centre County Public Defender’s Office) pro bono asosida ishlab, jinoyat huquqi sohasida, shuningdek Pensilvaniyadagi RE/MAX Centre Realty kompaniyasida yuridik yordamchi sifatida ishlab, koʻchmas mulk sohasida tajriba orttirgan.',
+      'U Penn State Law’da grant asosida LL.M. darajasini olgan va 2025-yil iyul oyida Nyu-York advokatlik imtihonini (UBE) birinchi urinishdayoq topshirgan, shuningdek MPRE va New York Law Examination imtihonlarini ham topshirgan va Nyu-York shtatida advokatlik faoliyatiga ruxsat olgan. Manhettendagi yuridik firmaga qoʻshilishdan oldin Aziza Pensilvaniyadagi Centre County jamoat himoyachisi boshqarmasida (Centre County Public Defender’s Office) pro bono asosida ishlab, jinoyat huquqi sohasida, shuningdek Pensilvaniyadagi RE/MAX Centre Realty kompaniyasida yuridik yordamchi sifatida ishlab, koʻchmas mulk sohasida tajriba orttirgan.',
       'Uning sunʼiy intellekt, maxfiylik va maʼlumotlar himoyasi boʻyicha tadqiqotlari beshta jurnalda chop etilgan.',
     ],
     quote: 'Har bir ish alohida, diqqat bilan yondashuvga loyiq.',
