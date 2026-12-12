@@ -48,7 +48,7 @@ export const ui: Record<Lang, Copy> = {
     heroCta: 'Read the guides',
     heroSecondary: 'Publications',
     areasTitle: 'Guides',
-    areasLead: 'GENERAL INFORMATION ONLY, NOT LEGAL ADVICE.',
+    areasLead: 'This website is for educational purposes only and is <strong>NOT</strong> legal advice.',
     areas: [
       { title: 'Family immigration', body: 'Marriage-based green cards, K-1 fiancé(e) visas and I-130 petitions for relatives.' },
       { title: 'Work & talent visas', body: 'O-1, EB-1, EB-2 NIW, H-1B and L-1: how the main routes compare.' },
@@ -87,7 +87,7 @@ export const ui: Record<Lang, Copy> = {
     heroCta: 'Читать обзоры',
     heroSecondary: 'Публикации',
     areasTitle: 'Обзоры',
-    areasLead: 'ТОЛЬКО ОБЩАЯ ИНФОРМАЦИЯ, НЕ ЮРИДИЧЕСКАЯ КОНСУЛЬТАЦИЯ.',
+    areasLead: 'Этот сайт носит исключительно образовательный характер и <strong>НЕ</strong> является юридической консультацией.',
     areas: [
       { title: 'Семейная иммиграция', body: 'Грин-карта через брак, виза невесты K-1 и петиции I-130 для родственников.' },
       { title: 'Рабочие и талант-визы', body: 'O-1, EB-1, EB-2 NIW, H-1B и L-1: сравнение основных путей.' },
@@ -126,7 +126,7 @@ export const ui: Record<Lang, Copy> = {
     heroCta: 'Qoʻllanmalarni oʻqish',
     heroSecondary: 'Nashrlar',
     areasTitle: 'Qoʻllanmalar',
-    areasLead: 'FAQAT UMUMIY MAʼLUMOT, HUQUQIY MASLAHAT EMAS.',
+    areasLead: 'Ushbu sayt faqat taʼlimiy maqsadlarga xizmat qiladi va huquqiy maslahat <strong>EMAS</strong>.',
     areas: [
       { title: 'Oilaviy immigratsiya', body: 'Nikoh orqali grin karta, K-1 kelin-kuyov vizasi va qarindoshlar uchun I-130 petitsiyalari.' },
       { title: 'Ish va isteʼdod vizalari', body: 'O-1, EB-1, EB-2 NIW, H-1B va L-1: asosiy yoʻllarni solishtirish.' },
