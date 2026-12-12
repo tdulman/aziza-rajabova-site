@@ -54,7 +54,7 @@ export const profile: Record<Lang, Profile> = {
     ],
     bio: [
       'Азиза Раджабова — адвокат в Нью-Йорке, владеющая английским, русским и узбекским языками. Она родилась в Джизаке, изучала международное право в Университете мировой экономики и дипломатии в Ташкенте.',
-      'Она получила степень магистра права в юридической школе Пенсильванского государственного университета по стипендии и допущена к адвокатской практике в штате Нью-Йорк. До прихода в юридическую фирму на Манхэттене Азиза получила опыт в уголовном праве, работая на общественных началах в Управлении общественного защитника округа Сентр в Пенсильвании, а также в сфере недвижимости, работая юридическим ассистентом в агентстве недвижимости «Ри/Макс Сентр Риэлти» в Пенсильвании.',
+      'Она получила степень магистра права в юридической школе Пенсильванского государственного университета по стипендии и допущена к адвокатской практике в штате Нью-Йорк. До прихода в юридическую фирму на Манхэттене Азиза получила опыт в уголовном праве, безвозмездно работая в офисе государственного защитника (службы, которая бесплатно защищает обвиняемых в суде) округа Сентр в Пенсильвании, а также в сфере недвижимости, работая юридическим ассистентом в агентстве недвижимости RE/MAX Centre Realty в Пенсильвании.',
       'Её исследования об искусственном интеллекте, конфиденциальности и защите данных опубликованы в пяти журналах.',
     ],
     quote: 'Каждое дело заслуживает отдельного, внимательного подхода.',
@@ -76,7 +76,7 @@ export const profile: Record<Lang, Profile> = {
     ],
     bio: [
       'Aziza Rajabova Nyu-Yorkda faoliyat yurituvchi advokat boʻlib, ingliz, rus va oʻzbek tillarida soʻzlashadi. U Jizzaxda tugʻilgan, Toshkentdagi Jahon iqtisodiyoti va diplomatiya universitetida xalqaro huquqni oʻrgangan.',
-      'U Pensilvaniya shtat universitetining yuridik maktabida grant asosida huquq magistri darajasini olgan va Nyu-York shtatida advokatlik faoliyatiga ruxsat olgan. Manhettendagi yuridik firmaga qoʻshilishdan oldin Aziza Pensilvaniyadagi Sentr okrugi jamoat himoyachisi boshqarmasida bepul asosda ishlab, jinoyat huquqi sohasida, shuningdek Pensilvaniyadagi «Ri/Maks Sentr Rielti» koʻchmas mulk agentligida yuridik yordamchi sifatida ishlab, koʻchmas mulk sohasida tajriba orttirgan.',
+      'U Pensilvaniya shtat universitetining yuridik maktabida grant asosida huquq magistri darajasini olgan va Nyu-York shtatida advokatlik faoliyatiga ruxsat olgan. Manhettendagi yuridik firmaga qoʻshilishdan oldin Aziza Pensilvaniyadagi Sentr okrugi jamoat himoyachisi boshqarmasida bepul asosda ishlab, jinoyat huquqi sohasida, shuningdek Pensilvaniyadagi RE/MAX Centre Realty koʻchmas mulk agentligida yuridik yordamchi sifatida ishlab, koʻchmas mulk sohasida tajriba orttirgan.',
       'Uning sunʼiy intellekt, maxfiylik va maʼlumotlar himoyasi boʻyicha tadqiqotlari beshta jurnalda chop etilgan.',
     ],
     quote: 'Har bir ish alohida, diqqat bilan yondashuvga loyiq.',
