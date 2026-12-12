@@ -17,8 +17,6 @@ type Profile = {
   quote: string;
   timelineTitle: string;
   timeline: { years: string; title: string; place: string }[];
-  examsTitle: string;
-  exams: string[];
   pubTitle: string;
   pubLead: string;
   read: string;
@@ -44,8 +42,6 @@ export const profile: Record<Lang, Profile> = {
       { years: '2022 – 2023', title: 'LL.M., Penn State Law', place: 'Pennsylvania, USA' },
       { years: '2018 – 2022', title: 'LL.B., International Law', place: 'University of World Economy and Diplomacy, Tashkent' },
     ],
-    examsTitle: 'Examinations',
-    exams: ['Uniform Bar Examination, New York (July 2025)', 'Multistate Professional Responsibility Examination (MPRE)', 'New York Law Course and Examination (NYLC / NYLE)'],
     pubTitle: 'Publications',
     pubLead: 'Selected articles on artificial intelligence, privacy and data protection.',
     read: 'Read article',
@@ -69,8 +65,6 @@ export const profile: Record<Lang, Profile> = {
       { years: '2022 – 2023', title: 'LL.M., Penn State Law', place: 'Пенсильвания, США' },
       { years: '2018 – 2022', title: 'Бакалавр, международное право', place: 'Университет мировой экономики и дипломатии, Ташкент' },
     ],
-    examsTitle: 'Экзамены',
-    exams: ['Uniform Bar Examination, Нью-Йорк (июль 2025)', 'Multistate Professional Responsibility Examination (MPRE)', 'New York Law Course и Examination (NYLC / NYLE)'],
     pubTitle: 'Публикации',
     pubLead: 'Избранные статьи об искусственном интеллекте, конфиденциальности и защите данных.',
     read: 'Читать статью',
@@ -94,8 +88,6 @@ export const profile: Record<Lang, Profile> = {
       { years: '2022 – 2023', title: 'LL.M., Penn State Law', place: 'Pensilvaniya, AQSH' },
       { years: '2018 – 2022', title: 'Bakalavr, xalqaro huquq', place: 'Jahon iqtisodiyoti va diplomatiya universiteti, Toshkent' },
     ],
-    examsTitle: 'Imtihonlar',
-    exams: ['Uniform Bar Examination, Nyu-York (2025-yil iyul)', 'Multistate Professional Responsibility Examination (MPRE)', 'New York Law Course va Examination (NYLC / NYLE)'],
     pubTitle: 'Nashrlar',
     pubLead: 'Sunʼiy intellekt, maxfiylik va maʼlumotlar himoyasi boʻyicha tanlangan maqolalar.',
     read: 'Maqolani oʻqish',
