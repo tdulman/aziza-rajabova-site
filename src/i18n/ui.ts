@@ -12,7 +12,7 @@ export const servicePath = (lang: Lang, slug: string) => `${paths[lang]}guides/$
 export const LINKEDIN = 'https://www.linkedin.com/in/azizarajabova/';
 // Professional (non-legal) contact address. Leave empty until Aziza confirms it:
 // nothing is rendered while it is empty, so no placeholder can go live.
-export const CONTACT_EMAIL = '';
+export const CONTACT_EMAIL = 'contact@azizarajabova.com';
 // Rule 7.1(h): advertisements must carry the name, principal law office address and a phone number.
 export const FIRM = 'Ballon Stoll P.C.';
 export const FIRM_ADDRESS = '810 Seventh Avenue, New York, NY 10019';
