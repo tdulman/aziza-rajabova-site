@@ -11,11 +11,14 @@ type ServiceCopy = {
   faq: { q: string; a: string }[];
 };
 
-export type Service = { slug: string } & Record<Lang, ServiceCopy>;
+// published / modified: ISO dates for structured data. Update `modified` whenever a guide's text changes.
+export type Service = { slug: string; published: string; modified: string } & Record<Lang, ServiceCopy>;
 
 export const services: Service[] = [
   {
     slug: 'family-immigration',
+    published: '2026-12-12',
+    modified: '2026-12-12',
     en: {
       title: 'Family immigration',
       metaDescription: 'Marriage-based green cards, K-1 fiancé(e) visas and I-130 family petitions: a general guide in English, Russian and Uzbek.',
@@ -79,6 +82,8 @@ export const services: Service[] = [
   },
   {
     slug: 'work-and-talent-visas',
+    published: '2026-12-12',
+    modified: '2026-12-12',
     en: {
       title: 'Work & talent visas',
       metaDescription: 'O-1, EB-1, EB-2 NIW, H-1B and L-1: choosing a U.S. work or talent visa route: a general guide in English, Russian and Uzbek.',

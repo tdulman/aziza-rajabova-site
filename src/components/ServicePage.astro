@@ -20,8 +20,22 @@ const extraLd = [
     description: s.metaDescription,
     inLanguage: t.htmlLang,
     url: pageUrl,
+    mainEntityOfPage: pageUrl,
+    isPartOf: { '@id': new URL('/#website', site).href },
+    image: new URL('/images/aziza-hero-800.jpg', site).href,
+    datePublished: service.published,
+    dateModified: service.modified,
     author: { '@id': new URL('/#aziza', site).href },
+    publisher: { '@id': new URL('/#aziza', site).href },
     genre: 'General legal information (not legal advice)',
+  },
+  {
+    '@type': 'BreadcrumbList',
+    '@id': `${pageUrl}#breadcrumb`,
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t.name, item: new URL(paths[lang], site).href },
+      { '@type': 'ListItem', position: 2, name: s.title, item: pageUrl },
+    ],
   },
   {
     '@type': 'FAQPage',
@@ -31,7 +45,7 @@ const extraLd = [
   },
 ];
 ---
-<Base lang={lang} title={`${s.title} · ${t.name}`} description={s.metaDescription} alternates={alternates} extraLd={extraLd}>
+<Base lang={lang} title={`${s.title} · ${t.name}`} description={s.metaDescription} alternates={alternates} extraLd={extraLd} ogType="article">
   <Header lang={lang} alternates={alternates} />
   <main>
     <section class="intro">
