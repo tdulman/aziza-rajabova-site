@@ -5,7 +5,6 @@ const { lang, alternates } = Astro.props;
 const t = ui[lang];
 const home = paths[lang];
 ---
-<div class="draft">Önizleme · Metinler ve bilgiler taslaktır, Aziza onaylayana kadar yayına girmez.</div>
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href={home}>
@@ -29,7 +28,6 @@ const home = paths[lang];
 </header>
 
 <style>
-  .draft { background: #f4d35e; color: #2a2200; font: 500 13px/1.4 var(--sans); text-align: center; padding: 7px 16px; }
   .top { position: sticky; top: 0; z-index: 10; background: var(--deep); color: var(--on-deep); border-bottom: 1px solid rgba(184, 149, 90, .35); }
   .bar { display: flex; align-items: center; gap: 28px; min-height: 76px; flex-wrap: wrap; padding-block: 10px; }
   .brand { display: flex; gap: 14px; align-items: center; text-decoration: none; margin-right: auto; color: var(--on-deep); }

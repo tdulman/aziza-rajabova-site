@@ -11,8 +11,8 @@ const alternates = Astro.props.alternates ?? paths;
 const t = ui[lang];
 const pageTitle = title ?? t.metaTitle;
 const pageDescription = description ?? t.metaDescription;
-// Taslak dönemi: Aziza metinleri onaylayana kadar arama motorlarına kapalı.
-const NOINDEX = true;
+// Launched December 2026.
+const NOINDEX = false;
 
 const site = Astro.site ?? new URL('https://example.com');
 const ld = {

@@ -1,5 +1,4 @@
-# Taslak dönemi: onaydan sonra "Disallow: /" kaldırılacak
 User-agent: *
-Disallow: /
+Allow: /
 
 Sitemap: https://azizarajabova.com/sitemap-index.xml
