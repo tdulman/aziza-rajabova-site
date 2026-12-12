@@ -3,7 +3,7 @@ import '@fontsource/playfair-display/500.css';
 import '@fontsource/playfair-display/500-italic.css';
 import '@fontsource/playfair-display/600.css';
 import '@fontsource-variable/inter/wght.css';
-import { ui, paths, languages, LINKEDIN, type Lang } from '../i18n/ui';
+import { ui, paths, languages, LINKEDIN, FIRM, PHONE, type Lang } from '../i18n/ui';
 import { profile } from '../i18n/profile';
 interface Props { lang: Lang; title?: string; description?: string; alternates?: Record<Lang, string> }
 const { lang, title, description } = Astro.props;
@@ -33,6 +33,12 @@ const ld = {
       ],
       knowsAbout: ['U.S. immigration law', 'Data privacy law'],
       sameAs: [LINKEDIN],
+      ...(PHONE ? { telephone: PHONE } : {}),
+      worksFor: {
+        '@type': 'LegalService',
+        name: FIRM,
+        address: { '@type': 'PostalAddress', streetAddress: '810 Seventh Avenue', addressLocality: 'New York', addressRegion: 'NY', postalCode: '10019', addressCountry: 'US' },
+      },
     },
   ],
 };

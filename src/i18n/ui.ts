@@ -13,6 +13,12 @@ export const LINKEDIN = 'https://www.linkedin.com/in/azizarajabova/';
 // Professional (non-legal) contact address. Leave empty until Aziza confirms it:
 // nothing is rendered while it is empty, so no placeholder can go live.
 export const CONTACT_EMAIL = '';
+// Rule 7.1(h): advertisements must carry the name, principal law office address and a phone number.
+export const FIRM = 'Ballon Stoll P.C.';
+export const FIRM_ADDRESS = '810 Seventh Avenue, New York, NY 10019';
+// Aziza's own number. Empty = not rendered. Do not launch while empty.
+export const PHONE = '';
+export const telHref = (n: string) => `tel:${n.replace(/[^0-9+]/g, '')}`;
 
 type Copy = {
   htmlLang: string;
@@ -33,6 +39,8 @@ type Copy = {
   contactLead: string;
   contactLinkedIn: string;
   contactEmail: string;
+  worksAt: string;
+  phone: string;
   contactNote: string;
   footer: { advertising: string; disclaimer: string; rights: string; privacy: string };
   svc: { kicker: string; who: string; how: string; questions: string; back: string; note: string; others: string };
@@ -61,8 +69,10 @@ export const ui: Record<Lang, Copy> = {
     contactLead: 'For speaking invitations, community events, media requests and professional collaboration.',
     contactLinkedIn: 'Connect on LinkedIn',
     contactEmail: 'Email',
+    worksAt: 'Works at',
+    phone: 'Phone',
     contactNote:
-      'This site does not offer legal services or accept legal inquiries. Contacting Aziza through this site or LinkedIn does not create an attorney-client relationship. Please do not send confidential information.',
+      'This site does not offer legal services or accept legal inquiries. Contacting Aziza does not create an attorney-client relationship. Please do not send confidential information.',
     svc: {
       kicker: 'Guide',
       who: 'Who this guide is for',
@@ -101,8 +111,10 @@ export const ui: Record<Lang, Copy> = {
     contactLead: 'Для приглашений выступить, общественных мероприятий, запросов СМИ и профессионального сотрудничества.',
     contactLinkedIn: 'Связаться в LinkedIn',
     contactEmail: 'Эл. почта',
+    worksAt: 'Место работы',
+    phone: 'Телефон',
     contactNote:
-      'Этот сайт не предлагает юридических услуг и не принимает юридических запросов. Обращение к Азизе через этот сайт или LinkedIn не создаёт отношений адвоката и клиента. Пожалуйста, не отправляйте конфиденциальную информацию.',
+      'Этот сайт не предлагает юридических услуг и не принимает юридических запросов. Обращение к Азизе не создаёт отношений адвоката и клиента. Пожалуйста, не отправляйте конфиденциальную информацию.',
     svc: {
       kicker: 'Обзор',
       who: 'Кому будет полезен этот обзор',
@@ -141,8 +153,10 @@ export const ui: Record<Lang, Copy> = {
     contactLead: 'Chiqish qilishga taklif, jamoat tadbirlari, matbuot soʻrovlari va professional hamkorlik uchun.',
     contactLinkedIn: 'LinkedIn orqali bogʻlanish',
     contactEmail: 'Elektron pochta',
+    worksAt: 'Ish joyi',
+    phone: 'Telefon',
     contactNote:
-      'Ushbu sayt huquqiy xizmat koʻrsatmaydi va huquqiy murojaatlarni qabul qilmaydi. Aziza bilan ushbu sayt yoki LinkedIn orqali bogʻlanish advokat va mijoz munosabatlarini yuzaga keltirmaydi. Iltimos, maxfiy maʼlumot yubormang.',
+      'Ushbu sayt huquqiy xizmat koʻrsatmaydi va huquqiy murojaatlarni qabul qilmaydi. Aziza bilan bogʻlanish advokat va mijoz munosabatlarini yuzaga keltirmaydi. Iltimos, maxfiy maʼlumot yubormang.',
     svc: {
       kicker: 'Qoʻllanma',
       who: 'Bu qoʻllanma kimlar uchun',

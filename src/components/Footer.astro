@@ -1,5 +1,5 @@
 ---
-import { ui, privacyPath, type Lang } from '../i18n/ui';
+import { ui, privacyPath, FIRM, FIRM_ADDRESS, PHONE, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const t = ui[Astro.props.lang];
 const year = new Date().getFullYear();
@@ -7,6 +7,7 @@ const year = new Date().getFullYear();
 <footer class="foot">
   <div class="wrap">
     <p class="adv">{t.footer.advertising}</p>
+    <p>{t.name} · {FIRM} · {FIRM_ADDRESS}{PHONE && ` · ${PHONE}`}</p>
     <p>{t.footer.disclaimer}</p>
     <p>© {year} {t.name}. {t.footer.rights} · <a href={privacyPath(Astro.props.lang)}>{t.footer.privacy}</a></p>
   </div>
