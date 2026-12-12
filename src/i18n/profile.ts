@@ -28,8 +28,7 @@ export const profile: Record<Lang, Profile> = {
     creds: [
       { value: 'LL.M.', label: 'Penn State Law' },
       { value: 'LL.B.', label: 'University of World Economy and Diplomacy' },
-      { value: 'New York', label: 'Admitted to the bar' },
-      { value: '5', label: 'Published articles' },
+      { value: 'Admissions', label: 'State of New York' },
     ],
     bio: [
       'Aziza Rajabova is a New York attorney who speaks English, Russian and Uzbek. Born in Jizzakh, Uzbekistan, she studied international law at the University of World Economy and Diplomacy in Tashkent.',
@@ -51,8 +50,7 @@ export const profile: Record<Lang, Profile> = {
     creds: [
       { value: 'LL.M.', label: 'Penn State Law' },
       { value: 'LL.B.', label: 'Университет мировой экономики и дипломатии' },
-      { value: 'Нью-Йорк', label: 'Допуск к адвокатской практике' },
-      { value: '5', label: 'Опубликованных статей' },
+      { value: 'Допуск к практике', label: 'Штат Нью-Йорк' },
     ],
     bio: [
       'Азиза Раджабова — адвокат в Нью-Йорке, владеющая английским, русским и узбекским языками. Она родилась в Джизаке, изучала международное право в Университете мировой экономики и дипломатии в Ташкенте.',
@@ -74,8 +72,7 @@ export const profile: Record<Lang, Profile> = {
     creds: [
       { value: 'LL.M.', label: 'Penn State Law' },
       { value: 'LL.B.', label: 'Jahon iqtisodiyoti va diplomatiya universiteti' },
-      { value: 'Nyu-York', label: 'Advokatlik faoliyatiga ruxsat' },
-      { value: '5', label: 'Chop etilgan maqola' },
+      { value: 'Advokatlik ruxsati', label: 'Nyu-York shtati' },
     ],
     bio: [
       'Aziza Rajabova Nyu-Yorkda faoliyat yurituvchi advokat boʻlib, ingliz, rus va oʻzbek tillarida soʻzlashadi. U Jizzaxda tugʻilgan, Toshkentdagi Jahon iqtisodiyoti va diplomatiya universitetida xalqaro huquqni oʻrgangan.',

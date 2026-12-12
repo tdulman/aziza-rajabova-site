@@ -148,7 +148,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
   .plate figcaption strong { font: italic 500 16px var(--serif); color: var(--on-deep); }
 
   .creds { background: var(--deep-2); border-top: 1px solid rgba(184, 149, 90, .3); }
-  .creds ul { list-style: none; margin: 0 auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .creds ul { list-style: none; margin: 0 auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .creds li { padding: 26px 24px; border-left: 1px solid rgba(255, 255, 255, .08); display: grid; gap: 4px; }
   .creds li:first-child { border-left: 0; padding-left: 0; }
   .creds strong { font: 500 26px/1.1 var(--serif); color: var(--gold-2); }
@@ -203,11 +203,6 @@ const pad = (n: number) => String(n).padStart(2, '0');
   .channels a:hover .v { color: var(--gold-2); }
   .contact .note { font-size: 14px; color: var(--on-deep-muted); max-width: 60ch; padding: 16px 18px; border-left: 2px solid var(--gold); background: var(--deep-2); }
 
-  @media (max-width: 960px) {
-    .creds ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .creds li:nth-child(3) { border-left: 0; padding-left: 0; }
-    .creds li:nth-child(n+3) { border-top: 1px solid rgba(255, 255, 255, .08); }
-  }
   @media (max-width: 860px) {
     .hero-grid, .split, .about, .cv { grid-template-columns: minmax(0, 1fr); }
     .plate { justify-self: start; max-width: 360px; width: calc(100% - 14px); margin: 14px 0 0 14px; }
@@ -220,8 +215,8 @@ const pad = (n: number) => String(n).padStart(2, '0');
     .practice .arrow { display: none; }
     .pubs .read { grid-column: 2; }
     .practice strong { font-size: 21px; }
-    .creds li { padding: 20px 14px 20px 0; }
-    .creds li + li { padding-left: 14px; }
-    .creds li:nth-child(3) { padding-left: 0; }
+    .creds ul { grid-template-columns: minmax(0, 1fr); }
+    .creds li { padding: 18px 0; border-left: 0; }
+    .creds li + li { border-top: 1px solid rgba(255, 255, 255, .08); }
   }
 </style>
