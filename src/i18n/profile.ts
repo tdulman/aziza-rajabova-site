@@ -42,7 +42,6 @@ export const profile: Record<Lang, Profile> = {
     timelineTitle: 'Experience and education',
     timeline: [
       { years: '2022 – 2023', title: 'LL.M., Penn State Law', place: 'Pennsylvania, USA' },
-      { years: '2021 – 2022', title: 'Legal intern, consular department', place: 'Ministry of Foreign Affairs of Uzbekistan' },
       { years: '2018 – 2022', title: 'LL.B., International Law', place: 'University of World Economy and Diplomacy, Tashkent' },
     ],
     examsTitle: 'Examinations',
@@ -68,7 +67,6 @@ export const profile: Record<Lang, Profile> = {
     timelineTitle: 'Опыт и образование',
     timeline: [
       { years: '2022 – 2023', title: 'LL.M., Penn State Law', place: 'Пенсильвания, США' },
-      { years: '2021 – 2022', title: 'Юридическая практика, консульское управление', place: 'Министерство иностранных дел Узбекистана' },
       { years: '2018 – 2022', title: 'Бакалавр, международное право', place: 'Университет мировой экономики и дипломатии, Ташкент' },
     ],
     examsTitle: 'Экзамены',
@@ -94,7 +92,6 @@ export const profile: Record<Lang, Profile> = {
     timelineTitle: 'Tajriba va taʼlim',
     timeline: [
       { years: '2022 – 2023', title: 'LL.M., Penn State Law', place: 'Pensilvaniya, AQSH' },
-      { years: '2021 – 2022', title: 'Yuridik amaliyotchi, konsullik boshqarmasi', place: 'Oʻzbekiston Tashqi ishlar vazirligi' },
       { years: '2018 – 2022', title: 'Bakalavr, xalqaro huquq', place: 'Jahon iqtisodiyoti va diplomatiya universiteti, Toshkent' },
     ],
     examsTitle: 'Imtihonlar',
