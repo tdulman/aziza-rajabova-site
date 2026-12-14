@@ -9,7 +9,7 @@ const { lang } = Astro.props;
 const t = privacy[lang];
 const alternates = Object.fromEntries((Object.keys(languages) as Lang[]).map((l) => [l, privacyPath(l)])) as Record<Lang, string>;
 ---
-<Base lang={lang} title={`${t.title} · ${ui[lang].name}`} description={t.title} alternates={alternates}>
+<Base lang={lang} title={`${t.title} · ${ui[lang].name}`} description={t.metaDescription} alternates={alternates}>
   <Header lang={lang} alternates={alternates} />
   <main class="band">
     <article class="wrap doc">
