@@ -49,7 +49,7 @@ type Copy = {
 export const ui: Record<Lang, Copy> = {
   en: {
     htmlLang: 'en',
-    metaTitle: 'Aziza Rajabova · Attorney, New York',
+    metaTitle: 'Aziza Rajabova · New York Attorney · U.S. Immigration Guides',
     metaDescription:
       'New York attorney Aziza Rajabova: biography, articles on privacy and data protection, and general U.S. immigration guides in English, Russian and Uzbek.',
     nav: { areas: 'Guides', about: 'About', pubs: 'Publications', contact: 'Contact' },
@@ -91,7 +91,7 @@ export const ui: Record<Lang, Copy> = {
 
   ru: {
     htmlLang: 'ru',
-    metaTitle: 'Азиза Раджабова · Адвокат, Нью-Йорк',
+    metaTitle: 'Азиза Раджабова · Адвокат, Нью-Йорк · Обзоры по иммиграции в США',
     metaDescription:
       'Азиза Раджабова, адвокат в Нью-Йорке: биография, статьи о защите данных и общие обзоры иммиграционного права США на русском, английском и узбекском.',
     nav: { areas: 'Обзоры', about: 'Об Азизе', pubs: 'Публикации', contact: 'Контакты' },
@@ -133,7 +133,7 @@ export const ui: Record<Lang, Copy> = {
 
   uz: {
     htmlLang: 'uz-Latn',
-    metaTitle: 'Aziza Rajabova · Advokat, Nyu-York',
+    metaTitle: 'Aziza Rajabova · Advokat, Nyu-York · AQSH immigratsiyasi qoʻllanmalari',
     metaDescription:
       'Aziza Rajabova, Nyu-Yorkdagi advokat: tarjimai hol, maʼlumotlar himoyasi haqida maqolalar va AQSH immigratsiyasi boʻyicha umumiy qoʻllanmalar.',
     nav: { areas: 'Qoʻllanmalar', about: 'Aziza haqida', pubs: 'Nashrlar', contact: 'Aloqa' },
