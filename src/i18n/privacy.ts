@@ -2,11 +2,12 @@
 // DRAFT: add a contact address for privacy requests once Aziza confirms her professional email.
 import type { Lang } from './ui';
 
-type Privacy = { title: string; updated: string; sections: { h: string; p: string[] }[] };
+type Privacy = { title: string; metaDescription: string; updated: string; sections: { h: string; p: string[] }[] };
 
 export const privacy: Record<Lang, Privacy> = {
   en: {
     title: 'Privacy policy',
+    metaDescription: 'Privacy policy of azizarajabova.com: no forms, no analytics and no advertising cookies. What the hosting provider processes and how contact works.',
     updated: 'Last updated: December 2026 (draft)',
     sections: [
       { h: 'About this site', p: ['This is the personal website of Aziza Rajabova, an attorney admitted in New York. It presents her biography, publications and general information guides. It does not offer legal services and does not accept legal inquiries.'] },
@@ -19,6 +20,7 @@ export const privacy: Record<Lang, Privacy> = {
   },
   ru: {
     title: 'Политика конфиденциальности',
+    metaDescription: 'Политика конфиденциальности azizarajabova.com: без форм, аналитики и рекламных куки-файлов. Какие данные обрабатывает хостинг и как связаться.',
     updated: 'Последнее обновление: декабрь 2026 (черновик)',
     sections: [
       { h: 'Об этом сайте', p: ['Это личный сайт Азизы Раджабовой, адвоката, допущенного к практике в штате Нью-Йорк. На нём представлены её биография, публикации и общие информационные обзоры. Сайт не предлагает юридических услуг и не принимает юридических запросов.'] },
@@ -31,6 +33,7 @@ export const privacy: Record<Lang, Privacy> = {
   },
   uz: {
     title: 'Maxfiylik siyosati',
+    metaDescription: 'azizarajabova.com maxfiylik siyosati: shakllar, analitika va reklama kuki fayllari yoʻq. Xosting provayderi qanday maʼlumotlarni qayta ishlaydi.',
     updated: 'Soʻnggi yangilanish: 2026-yil dekabr (qoralama)',
     sections: [
       { h: 'Ushbu sayt haqida', p: ['Bu Nyu-York shtatida advokatlik faoliyatiga ruxsat olgan Aziza Rajabovaning shaxsiy veb-sayti. Unda uning tarjimai holi, nashrlari va umumiy maʼlumot beruvchi qoʻllanmalar joylashgan. Sayt huquqiy xizmat koʻrsatmaydi va huquqiy murojaatlarni qabul qilmaydi.'] },

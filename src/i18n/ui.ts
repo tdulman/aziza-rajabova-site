@@ -51,7 +51,7 @@ export const ui: Record<Lang, Copy> = {
     htmlLang: 'en',
     metaTitle: 'Aziza Rajabova · Attorney, New York',
     metaDescription:
-      'Aziza Rajabova is a New York attorney. Biography, publications on privacy and data protection, and general guides to U.S. immigration law in English, Russian and Uzbek.',
+      'New York attorney Aziza Rajabova: biography, articles on privacy and data protection, and general U.S. immigration guides in English, Russian and Uzbek.',
     nav: { areas: 'Guides', about: 'About', pubs: 'Publications', contact: 'Contact' },
     name: 'Aziza Rajabova', mono: 'A.R.',
     role: 'Attorney · New York',
@@ -93,7 +93,7 @@ export const ui: Record<Lang, Copy> = {
     htmlLang: 'ru',
     metaTitle: 'Азиза Раджабова · Адвокат, Нью-Йорк',
     metaDescription:
-      'Азиза Раджабова — адвокат в Нью-Йорке. Биография, публикации о конфиденциальности и защите данных и общие обзоры иммиграционного права США на русском, английском и узбекском.',
+      'Азиза Раджабова, адвокат в Нью-Йорке: биография, статьи о защите данных и общие обзоры иммиграционного права США на русском, английском и узбекском.',
     nav: { areas: 'Обзоры', about: 'Об Азизе', pubs: 'Публикации', contact: 'Контакты' },
     name: 'Азиза Раджабова', mono: 'А.Р.',
     role: 'Адвокат (штат Нью-Йорк, США)',
@@ -135,7 +135,7 @@ export const ui: Record<Lang, Copy> = {
     htmlLang: 'uz-Latn',
     metaTitle: 'Aziza Rajabova · Advokat, Nyu-York',
     metaDescription:
-      'Aziza Rajabova Nyu-Yorkdagi advokat. Tarjimai hol, maxfiylik va maʼlumotlar himoyasi boʻyicha nashrlar hamda AQSH immigratsiya huquqi boʻyicha oʻzbek, rus va ingliz tillarida umumiy qoʻllanmalar.',
+      'Aziza Rajabova, Nyu-Yorkdagi advokat: tarjimai hol, maʼlumotlar himoyasi haqida maqolalar va AQSH immigratsiyasi boʻyicha umumiy qoʻllanmalar.',
     nav: { areas: 'Qoʻllanmalar', about: 'Aziza haqida', pubs: 'Nashrlar', contact: 'Aloqa' },
     name: 'Aziza Rajabova', mono: 'A.R.',
     role: 'Advokat (Nyu-York shtati, AQSH)',
