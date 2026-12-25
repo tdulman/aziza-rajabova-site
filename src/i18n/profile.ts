@@ -8,7 +8,7 @@ export const publications = [
   { title: 'Safeguarding Privacy in a Connected World: The Legal Imperatives of Data Privacy in International Law', journal: 'Uzbek Scholar', url: 'https://uzbekscholar.com/index.php/uzs/article/view/975', topic: { en: 'International law', ru: 'Международное право', uz: 'Xalqaro huquq' } },
   { title: 'Social Media Influencers and Data Privacy: Legal Obligations and Responsibilities', journal: 'Uz Researchers', url: 'https://uzresearchers.com/index.php/stj/article/view/3928', topic: { en: 'Data protection', ru: 'Защита данных', uz: 'Maʼlumotlar himoyasi' } },
   { title: 'Navigating Legal Data Privacy Risks in Real Estate Transactions', journal: 'Semantic Journals', url: 'https://web.semanticjournals.org/index.php/wos/article/view/575', topic: { en: 'Real estate', ru: 'Недвижимость', uz: 'Koʻchmas mulk' } },
-  { title: 'Navigating the Complexities of Consumer Data Protection and Privacy Rights in International Real Estate Markets', journal: 'Sciencebox', url: 'https://sciencebox.uz/index.php/jars/article/view/11640', topic: { en: 'International real estate', ru: 'Международная недвижимость', uz: 'Xalqaro koʻchmas mulk' } },
+  { title: 'Navigating the Complexities of Consumer Data Protection and Privacy Rights in International Real Estate Markets', journal: 'Sciencebox', url: 'https://doi.org/10.5281/zenodo.13284341', topic: { en: 'International real estate', ru: 'Международная недвижимость', uz: 'Xalqaro koʻchmas mulk' } },
 ];
 
 type Profile = {
